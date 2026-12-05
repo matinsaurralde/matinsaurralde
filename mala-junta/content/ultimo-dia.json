@@ -1,0 +1,774 @@
+{
+  "chapters": [
+    {
+      "id": "inicio",
+      "name": "Cómo empezó todo"
+    },
+    {
+      "id": "citas",
+      "name": "Las primeras citas"
+    },
+    {
+      "id": "noviazgo",
+      "name": "El noviazgo"
+    },
+    {
+      "id": "familia",
+      "name": "Conociendo a la familia"
+    },
+    {
+      "id": "viajes",
+      "name": "Viajes y recuerdos"
+    },
+    {
+      "id": "convivencia",
+      "name": "La convivencia"
+    },
+    {
+      "id": "propuesta",
+      "name": "La propuesta"
+    },
+    {
+      "id": "casamiento",
+      "name": "El casamiento"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "chapter": "inicio",
+      "text": "¿Dónde conoció a {novia}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q002",
+      "chapter": "inicio",
+      "text": "¿En qué año se conocieron?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q003",
+      "chapter": "inicio",
+      "text": "¿Quién los presentó?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q004",
+      "chapter": "inicio",
+      "text": "¿Quién encaró primero?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Fue mutuo",
+        "Los empujó un amigo"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q005",
+      "chapter": "inicio",
+      "text": "¿Qué fue lo primero que le dijo?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q006",
+      "chapter": "inicio",
+      "text": "¿Qué fue lo primero que le llamó la atención de {novia}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q007",
+      "chapter": "inicio",
+      "text": "¿Cómo consiguió su Instagram o su número?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q008",
+      "chapter": "inicio",
+      "text": "¿Quién siguió primero al otro en Instagram?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Ni se acuerdan"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q009",
+      "chapter": "inicio",
+      "text": "¿Cuál fue el primer mensaje que le mandó?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q010",
+      "chapter": "inicio",
+      "text": "¿Cuánto tardó {novia} en contestarle?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q011",
+      "chapter": "inicio",
+      "text": "¿Qué fue lo primero que les contó a sus amigos sobre {novia}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q012",
+      "chapter": "citas",
+      "text": "¿Dónde tuvieron su primera cita?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q013",
+      "chapter": "citas",
+      "text": "¿Qué hicieron en esa primera cita?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q014",
+      "chapter": "citas",
+      "text": "¿Quién pagó la primera cita?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Mitad y mitad"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q015",
+      "chapter": "citas",
+      "text": "¿Qué se puso {novio} para esa primera cita?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q016",
+      "chapter": "citas",
+      "text": "¿Llegó tarde alguno a la primera cita?",
+      "type": "choice",
+      "options": [
+        "Llegó tarde {novio}",
+        "Llegó tarde {novia}",
+        "Los dos puntuales"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q017",
+      "chapter": "citas",
+      "text": "¿Dónde se dieron su primer beso?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q018",
+      "chapter": "citas",
+      "text": "¿Quién dio el primer beso?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Fue mutuo"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q019",
+      "chapter": "citas",
+      "text": "¿Qué hizo {novio} para impresionarla en las primeras salidas?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q020",
+      "chapter": "citas",
+      "text": "¿Qué película o serie vieron juntos por primera vez?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q021",
+      "chapter": "citas",
+      "text": "¿Cuál fue la primera foto que se sacaron juntos?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q022",
+      "chapter": "citas",
+      "text": "¿Cuál fue el primer papelón de {novio} delante de {novia}?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q023",
+      "chapter": "noviazgo",
+      "text": "¿Cuánto tiempo pasó hasta que se pusieron de novios?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q024",
+      "chapter": "noviazgo",
+      "text": "¿Cómo se pusieron de novios? ¿Se lo pidió o se dio solo?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q025",
+      "chapter": "noviazgo",
+      "text": "¿Qué fecha toman como aniversario?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q026",
+      "chapter": "noviazgo",
+      "text": "¿Quién dijo «te amo» primero?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Los dos a la vez",
+        "Nadie se acuerda"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q027",
+      "chapter": "noviazgo",
+      "text": "¿Cuándo se dio cuenta de que estaba enamorado?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q028",
+      "chapter": "noviazgo",
+      "text": "¿Cuál fue el primer regalo que le hizo?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q029",
+      "chapter": "noviazgo",
+      "text": "¿Cuál fue el primer apodo que le puso?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q030",
+      "chapter": "noviazgo",
+      "text": "¿Qué canción asocia {novio} con {novia}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q031",
+      "chapter": "noviazgo",
+      "text": "¿Cuándo subieron la primera foto juntos a redes?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q032",
+      "chapter": "noviazgo",
+      "text": "¿Cuál de sus amigos fue el primero en conocer a {novia}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q033",
+      "chapter": "noviazgo",
+      "text": "¿Qué amigo de {novio} tardó más en ganarse a {novia}?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q034",
+      "chapter": "noviazgo",
+      "text": "¿Por qué fue la primera discusión fuerte que tuvieron?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q035",
+      "chapter": "noviazgo",
+      "text": "¿Quién pidió perdón primero esa vez?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Nadie, se les pasó solo"
+      ],
+      "level": 2
+    },
+    {
+      "id": "q036",
+      "chapter": "noviazgo",
+      "text": "¿Cuál fue el regalo que peor le salió a {novio}?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q037",
+      "chapter": "familia",
+      "text": "¿Dónde conoció a sus suegros?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q038",
+      "chapter": "familia",
+      "text": "¿Qué impresión tuvo la primera vez que conoció a su suegro?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q039",
+      "chapter": "familia",
+      "text": "¿Qué llevó la primera vez que fue a comer a lo de los suegros?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q040",
+      "chapter": "familia",
+      "text": "¿Quién le cayó mejor de entrada?",
+      "type": "choice",
+      "options": [
+        "El suegro",
+        "La suegra",
+        "Los dos",
+        "Ninguno, costó"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q041",
+      "chapter": "familia",
+      "text": "¿Cuál fue su primer papelón con la familia de {novia}?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q042",
+      "chapter": "familia",
+      "text": "¿Qué plato de la suegra es su favorito?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q043",
+      "chapter": "familia",
+      "text": "¿Cómo reaccionó la familia de {novio} cuando conoció a {novia}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q044",
+      "chapter": "familia",
+      "text": "¿Quién de la familia de {novia} es su mayor aliado?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q045",
+      "chapter": "familia",
+      "text": "¿De qué tema mejor no hablar con el suegro?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q046",
+      "chapter": "familia",
+      "text": "¿Se quedó a dormir en lo de los suegros antes de casarse?",
+      "type": "choice",
+      "options": [
+        "Sí",
+        "No",
+        "Sí, pero a escondidas"
+      ],
+      "level": 2
+    },
+    {
+      "id": "q047",
+      "chapter": "viajes",
+      "text": "¿Cuál fue el primer viaje que hicieron juntos?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q048",
+      "chapter": "viajes",
+      "text": "¿Cuál fue la primera escapada de fin de semana que hicieron?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q049",
+      "chapter": "viajes",
+      "text": "¿Cuál fue el primer recital, partido o evento al que fueron juntos?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q050",
+      "chapter": "viajes",
+      "text": "¿Cuál es el mejor viaje que hicieron hasta ahora?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q051",
+      "chapter": "viajes",
+      "text": "¿Qué salió mal en algún viaje juntos?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q052",
+      "chapter": "viajes",
+      "text": "¿Se pelearon alguna vez en pleno viaje? ¿Por qué?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q053",
+      "chapter": "viajes",
+      "text": "¿Quién maneja en los viajes en auto?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Se turnan"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q054",
+      "chapter": "viajes",
+      "text": "¿Qué trajeron de un viaje que todavía tienen en casa?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q055",
+      "chapter": "viajes",
+      "text": "¿Cuál es la foto juntos que más le gusta?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q056",
+      "chapter": "viajes",
+      "text": "¿Qué lugar tienen pendiente para ir juntos?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q057",
+      "chapter": "convivencia",
+      "text": "¿Cuándo empezaron a convivir?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q058",
+      "chapter": "convivencia",
+      "text": "¿Quién propuso irse a vivir juntos?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Se dio solo"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q059",
+      "chapter": "convivencia",
+      "text": "¿Qué fue lo primero que compraron juntos para la casa?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q060",
+      "chapter": "convivencia",
+      "text": "¿Cuál es la comida favorita de {novia}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q061",
+      "chapter": "convivencia",
+      "text": "¿Quién cocina más?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "El delivery"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q062",
+      "chapter": "convivencia",
+      "text": "¿Qué lado de la cama es el de {novio}?",
+      "type": "choice",
+      "options": [
+        "Izquierdo",
+        "Derecho"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q063",
+      "chapter": "convivencia",
+      "text": "¿Qué hábito de {novio} le molesta más a {novia}?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q064",
+      "chapter": "convivencia",
+      "text": "¿Cuál es la frase que {novia} más le repite?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q065",
+      "chapter": "convivencia",
+      "text": "¿Qué tarea de la casa esquiva siempre {novio}?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q066",
+      "chapter": "convivencia",
+      "text": "¿Qué serie están viendo juntos ahora?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q067",
+      "chapter": "convivencia",
+      "text": "¿Quién se queda dormido primero en el sillón?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Los dos al mismo tiempo"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q068",
+      "chapter": "convivencia",
+      "text": "¿Quién manda con el control remoto?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Depende de si hay partido"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q069",
+      "chapter": "convivencia",
+      "text": "¿Tienen mascota? ¿Cómo se llama y quién eligió el nombre?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q070",
+      "chapter": "propuesta",
+      "text": "¿Cómo decidió pedirle matrimonio?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q071",
+      "chapter": "propuesta",
+      "text": "¿Cuánto tiempo lo estuvo planeando?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q072",
+      "chapter": "propuesta",
+      "text": "¿Dónde compró o eligió el anillo?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q073",
+      "chapter": "propuesta",
+      "text": "¿Le pidió la mano al suegro?",
+      "type": "choice",
+      "options": [
+        "Sí",
+        "No",
+        "Más o menos"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q074",
+      "chapter": "propuesta",
+      "text": "¿Quién fue el primer amigo al que le contó que se iba a casar?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q075",
+      "chapter": "propuesta",
+      "text": "¿Dónde le propuso matrimonio?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q076",
+      "chapter": "propuesta",
+      "text": "¿{novia} sospechaba algo?",
+      "type": "choice",
+      "options": [
+        "Ni idea",
+        "Algo sospechaba",
+        "Lo sabía todo"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q077",
+      "chapter": "propuesta",
+      "text": "¿Qué estuvo a punto de arruinar la sorpresa?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q078",
+      "chapter": "propuesta",
+      "text": "¿Qué fue lo primero que dijo {novia} cuando le propuso matrimonio?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q079",
+      "chapter": "propuesta",
+      "text": "¿Lloró alguno de los dos?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Los dos",
+        "Ninguno"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q080",
+      "chapter": "propuesta",
+      "text": "¿A quién llamaron primero para darle la noticia?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q081",
+      "chapter": "propuesta",
+      "text": "¿Cómo festejaron esa noche?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q082",
+      "chapter": "casamiento",
+      "text": "¿Quién eligió la fecha del casamiento?",
+      "type": "choice",
+      "options": [
+        "{novio}",
+        "{novia}",
+        "Los dos",
+        "La eligió el salón"
+      ],
+      "level": 1
+    },
+    {
+      "id": "q083",
+      "chapter": "casamiento",
+      "text": "¿Qué decisión del casamiento tomó {novio} solo?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q084",
+      "chapter": "casamiento",
+      "text": "¿En qué decisión del casamiento perdió {novio} la discusión?",
+      "type": "text",
+      "level": 2
+    },
+    {
+      "id": "q085",
+      "chapter": "casamiento",
+      "text": "¿Qué canción van a bailar en el vals o en la entrada?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q086",
+      "chapter": "casamiento",
+      "text": "¿Cuántos invitados van a ser, más o menos?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q087",
+      "chapter": "casamiento",
+      "text": "¿Qué es lo que más le está costando organizar del casamiento?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q088",
+      "chapter": "casamiento",
+      "text": "¿Adónde se van de luna de miel?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q089",
+      "chapter": "casamiento",
+      "text": "¿Qué le prometió a {novia} sobre esta despedida?",
+      "type": "text",
+      "level": 3
+    },
+    {
+      "id": "q090",
+      "chapter": "casamiento",
+      "text": "Si tuviera que describir a {novia} en una palabra, ¿cuál usaría?",
+      "type": "text",
+      "level": 1
+    },
+    {
+      "id": "q091",
+      "chapter": "casamiento",
+      "text": "¿Cuál es el mejor recuerdo que tiene de los dos?",
+      "type": "text",
+      "level": 1
+    }
+  ]
+}

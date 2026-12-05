@@ -1,0 +1,890 @@
+[
+  {
+    "id": "t001",
+    "text": "¿Quién sería el peor testigo de un casamiento?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t002",
+    "text": "¿Quién del grupo tiene menos autoridad moral para dar consejos amorosos?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t003",
+    "text": "¿Quién sería capaz de arruinar un asado familiar por querer demostrar que sabe de vinos?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t004",
+    "text": "¿Quién tiene más probabilidades de desaparecer del boliche sin avisarle a nadie?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t005",
+    "text": "¿A quién no le confiarías ni la organización de un cumpleaños infantil?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t006",
+    "text": "¿Quién tiene más chances de terminar esta noche en un telo de la ruta?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t007",
+    "text": "¿Quién manda audios de cuatro minutos para responder que sí?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t008",
+    "text": "¿Quién sería el primero en intentar chamuyarse a una prima de {novia}?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t009",
+    "text": "¿Quién te transfiere lo del asado tres semanas después y porque se lo reclamaste?",
+    "level": 1,
+    "tag": "plata"
+  },
+  {
+    "id": "t010",
+    "text": "¿Quién tiene más levante en su imaginación que en la vida real?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t011",
+    "text": "¿Quién sería capaz de organizar una despedida y olvidarse del novio?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t012",
+    "text": "¿Quién le da indicaciones al asador sin haber prendido un fuego en su vida?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t013",
+    "text": "¿Quién tuvo el levante del que más se arrepintió a la mañana siguiente?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t014",
+    "text": "¿Quién es el que siempre dice \"una y nos vamos\"?",
+    "level": 1,
+    "tag": "noche"
+  },
+  {
+    "id": "t015",
+    "text": "¿Quién necesitaría un abogado antes de mostrar su historial de WhatsApp?",
+    "level": 2,
+    "tag": "habitos"
+  },
+  {
+    "id": "t016",
+    "text": "¿Quién terminaría discutiendo de política con el suegro de {novio} en plena fiesta?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t017",
+    "text": "¿Quién sería el peor compañero para encubrir una cagada?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t018",
+    "text": "¿Quién le sigue dando like a las fotos de su ex a las 3 de la mañana?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t019",
+    "text": "¿Quién dice \"salgo en cinco\" y todavía no se bañó?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t020",
+    "text": "¿Quién va a usar esta noche el chamuyo de \"soy el que se casa\" para levantar?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t021",
+    "text": "¿Quién se cree mucho más fachero de lo que realmente es?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t022",
+    "text": "¿Quién sería capaz de pedirle plata prestada a {novio} durante su propio casamiento?",
+    "level": 2,
+    "tag": "plata"
+  },
+  {
+    "id": "t023",
+    "text": "¿Con quién no compartirías una carpa ni bajo amenaza?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t024",
+    "text": "¿Quién tiene más probabilidades de terminar desayunando con gente que acaba de conocer?",
+    "level": 1,
+    "tag": "noche"
+  },
+  {
+    "id": "t025",
+    "text": "¿Quién se hace amigo del patovica para entrar y termina sacado por el mismo patovica?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t026",
+    "text": "¿Quién llora con el himno en el Mundial y después lo niega?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t027",
+    "text": "¿Quién tiene más nudes en el celular que fotos con su familia?",
+    "level": 3,
+    "tag": "habitos"
+  },
+  {
+    "id": "t028",
+    "text": "¿Quién siempre \"se olvidó la billetera\" justo cuando llega la cuenta?",
+    "level": 2,
+    "tag": "plata"
+  },
+  {
+    "id": "t029",
+    "text": "¿Quién sería capaz de caer al casamiento con una acompañante que conoció la noche anterior?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t030",
+    "text": "¿A quién nunca le darías los anillos para que los lleve al altar?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t031",
+    "text": "¿Quién sigue con la cábala del Mundial y te echa la culpa si no la respetás?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t032",
+    "text": "¿Quién usa el mismo chamuyo desde la secundaria y todavía cree que funciona?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t033",
+    "text": "¿Quién tiene el grupo de WhatsApp de la familia silenciado desde 2019?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t034",
+    "text": "¿Quién se fue de una casa a las 6 de la mañana con las zapatillas en la mano?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t035",
+    "text": "¿Quién sería el primero en quedarse dormido en la previa?",
+    "level": 1,
+    "tag": "noche"
+  },
+  {
+    "id": "t036",
+    "text": "¿Quién se pone cariñoso con todos después del tercer fernet?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t037",
+    "text": "¿Quién va a sacar a bailar a la abuela de {novia} y la va a dejar sin aire?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t038",
+    "text": "¿Quién prende el fuego a las 10 de la noche y comemos a las 2?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t039",
+    "text": "¿Quién sería capaz de mandarle un mensaje a su ex esta misma noche?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t040",
+    "text": "¿Quién calcula la vaca al centavo y te reclama los 300 pesos del hielo?",
+    "level": 1,
+    "tag": "plata"
+  },
+  {
+    "id": "t041",
+    "text": "¿Quién es capaz de chapar con dos personas distintas en el mismo boliche?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t042",
+    "text": "¿Quién tiene el laburo más difícil de explicarle a una abuela?",
+    "level": 1,
+    "tag": "laburo"
+  },
+  {
+    "id": "t043",
+    "text": "¿Quién pone excusas con tres días de anticipación para no ir a un cumpleaños?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t044",
+    "text": "¿Quién tiene más capturas de chats ajenos guardadas que fotos propias?",
+    "level": 2,
+    "tag": "habitos"
+  },
+  {
+    "id": "t045",
+    "text": "¿Quién es capaz de perderse en Carlos Paz con el GPS prendido?",
+    "level": 1,
+    "tag": "noche"
+  },
+  {
+    "id": "t046",
+    "text": "¿Quién tiene un grupo de WhatsApp paralelo para hablar mal de este?",
+    "level": 2,
+    "tag": "amistad"
+  },
+  {
+    "id": "t047",
+    "text": "¿Quién va a llorar más que {novio} en el altar?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t048",
+    "text": "¿Quién usaría el baño del salón para algo más que ir al baño?",
+    "level": 3,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t049",
+    "text": "¿Quién habla de cripto en todos los asados aunque nunca ganó un peso?",
+    "level": 2,
+    "tag": "plata"
+  },
+  {
+    "id": "t050",
+    "text": "¿Quién confunde estar en pedo con ser simpático?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t051",
+    "text": "¿Quién dice que hace home office y está tirado en el sillón con la Play?",
+    "level": 2,
+    "tag": "laburo"
+  },
+  {
+    "id": "t052",
+    "text": "¿A quién llamarías para que te busque a las 5 de la mañana sin hacer preguntas?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t053",
+    "text": "¿Quién tiene la bio de Tinder más trucha del grupo?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t054",
+    "text": "¿Quién prepara el fernet más trucho del grupo y encima lo defiende?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t055",
+    "text": "¿Quién tuvo que esconderse en un placard cuando llegaron los viejos de la chica?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t056",
+    "text": "¿Quién le va a querer cambiar la playlist al DJ del casamiento?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t057",
+    "text": "¿Quién chamuyó en un after office y el lunes tuvo que mirar el piso en el ascensor?",
+    "level": 2,
+    "tag": "laburo"
+  },
+  {
+    "id": "t058",
+    "text": "¿Quién se queda hasta que prenden las luces y empiezan a barrer?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t059",
+    "text": "¿Quién manda \"jajaja\" sin haber escuchado el audio?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t060",
+    "text": "¿Quién gasta en una noche de boliche lo mismo que en el súper del mes?",
+    "level": 2,
+    "tag": "plata"
+  },
+  {
+    "id": "t061",
+    "text": "¿Quién cuenta la misma anécdota en cada juntada como si fuera nueva?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t062",
+    "text": "¿Quién tiene más probabilidades de despertarse mañana sin saber dónde está?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t063",
+    "text": "¿Quién se va a poner a hablar de fútbol con el cura?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t064",
+    "text": "¿Quién le va a preguntar a {novia} en plena fiesta \"¿y vos estás segura?\"?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t065",
+    "text": "¿Quién arranca el \"aplauso para el asador\" cuando el asador es él?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t066",
+    "text": "¿Quién sería el peor encargado de juntar la plata del regalo de casamiento?",
+    "level": 1,
+    "tag": "plata"
+  },
+  {
+    "id": "t067",
+    "text": "¿Quién se saca la remera en el boliche ni bien suena la Mona?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t068",
+    "text": "¿Quién tiene a un levante agendado como \"Gomería Juan\" para que no lo descubran?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t069",
+    "text": "¿Quién paga la cuota del gimnasio hace un año y fue tres veces?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t070",
+    "text": "¿Quién anuncia hace ocho años que renuncia y sigue en el mismo laburo?",
+    "level": 1,
+    "tag": "laburo"
+  },
+  {
+    "id": "t071",
+    "text": "¿Quién volvió más veces con la misma persona?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t072",
+    "text": "¿Quién dice que no le gusta bailar y a las 5 está en el medio de la ronda?",
+    "level": 1,
+    "tag": "noche"
+  },
+  {
+    "id": "t073",
+    "text": "¿Quién va a terminar la fiesta sin camisa arriba de una mesa?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t074",
+    "text": "¿Quién se cree que baila cuarteto mejor que un cordobés de verdad?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t075",
+    "text": "¿Quién se metió al lago en bolas en alguna joda y lo volvería a hacer?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t076",
+    "text": "¿Quién clava el visto en el grupo pero aparece al toque cuando hay asado?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t077",
+    "text": "¿Quién se tomó un \"día de salud mental\" que en realidad era resaca?",
+    "level": 2,
+    "tag": "laburo"
+  },
+  {
+    "id": "t078",
+    "text": "¿Quién tiene más compras de Mercado Libre sin sacar de la caja?",
+    "level": 1,
+    "tag": "plata"
+  },
+  {
+    "id": "t079",
+    "text": "¿Quién le escribe \"¿estás despierta?\" a las 4 de la mañana y lo considera estrategia?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t080",
+    "text": "¿Quién se va a llevar el centro de mesa a la casa?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t081",
+    "text": "¿Quién tuvo un chape de after office que todavía le cuesta mirar en la reunión de los lunes?",
+    "level": 3,
+    "tag": "laburo"
+  },
+  {
+    "id": "t082",
+    "text": "¿Quién va a querer hablar con el DJ \"porque es amigo de un amigo\"?",
+    "level": 1,
+    "tag": "noche"
+  },
+  {
+    "id": "t083",
+    "text": "¿Quién mandó el mensaje equivocado al grupo equivocado y todavía no se recuperó?",
+    "level": 2,
+    "tag": "habitos"
+  },
+  {
+    "id": "t084",
+    "text": "¿Quién discute media hora por un falta envido de 2014?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t085",
+    "text": "¿Quién va a encarar a una amiga de {novia} con el \"soy el mejor amigo del novio\"?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t086",
+    "text": "¿Quién saca fotos de todo y después nunca las manda al grupo?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t087",
+    "text": "¿Quién fue al telo más veces con el auto del viejo?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t088",
+    "text": "¿Quién va a estar en la hora loca con más cotillón que el novio?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t089",
+    "text": "¿Quién sería capaz de hacerse un tatuaje esta noche y arrepentirse en el desayuno?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t090",
+    "text": "¿Quién responde mails a las 2 de la mañana solo para parecer comprometido?",
+    "level": 1,
+    "tag": "laburo"
+  },
+  {
+    "id": "t091",
+    "text": "¿Quién le debe plata a más de la mitad de los que están acá?",
+    "level": 2,
+    "tag": "plata"
+  },
+  {
+    "id": "t092",
+    "text": "¿Quién le cuenta el final de la serie a todos sin que nadie pregunte?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t093",
+    "text": "¿Quién confundió el nombre de alguien en el peor momento posible?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t094",
+    "text": "¿Quién se toma la última birra de la heladera y no repone?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t095",
+    "text": "¿Quién sería capaz de querer subirse a la aerosilla en pedo a las 7 de la mañana?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t096",
+    "text": "¿Quién se va a quebrar dando el discurso en el casamiento?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t097",
+    "text": "¿Quién dice que la economía no le preocupa y tiene los dólares en el colchón?",
+    "level": 2,
+    "tag": "argentino"
+  },
+  {
+    "id": "t098",
+    "text": "¿Quién volvió más veces caminando a las 9 de la mañana con la ropa de la noche anterior?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t099",
+    "text": "¿Quién sería capaz de dejarse las llaves adentro esta misma noche?",
+    "level": 1,
+    "tag": "noche"
+  },
+  {
+    "id": "t100",
+    "text": "¿Quién tuvo el peor levante de la historia del grupo y lo defiende hasta hoy?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t101",
+    "text": "¿Quién se lesiona en el fútbol 5 y igual quiere seguir de arquero?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t102",
+    "text": "¿Quién sería capaz de mandarle un audio en pedo al papá de {novia}?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t103",
+    "text": "¿Quién le pone apodo a todo el mundo y nadie sabe de dónde salió?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t104",
+    "text": "¿Quién es capaz de chamuyarse a una tía de {novia}?",
+    "level": 3,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t105",
+    "text": "¿Quién pidió día de estudio en el laburo para ir a un recital?",
+    "level": 2,
+    "tag": "laburo"
+  },
+  {
+    "id": "t106",
+    "text": "¿Quién dio un nombre trucho en un boliche y después se olvidó cuál era?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t107",
+    "text": "¿Quién se va a hacer amigo del mozo para que le traiga champagne toda la noche?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t108",
+    "text": "¿Quién se chapó a alguien que después resultó ser prima de otro del grupo?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t109",
+    "text": "¿Quién rompió un joystick por perder un partido de FIFA?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t110",
+    "text": "¿Quién se pasó de rosca con el fernet y terminó abrazado al inodoro de un boliche?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t111",
+    "text": "¿Quién sería el primero en pedirse un Uber y dejar a todos tirados?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t112",
+    "text": "¿Quién tiene el historial de búsqueda más difícil de explicar?",
+    "level": 2,
+    "tag": "habitos"
+  },
+  {
+    "id": "t113",
+    "text": "¿Quién va a contar esta despedida dentro de veinte años como si fuera el gol a los ingleses?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t114",
+    "text": "¿Quién le vendió humo a un jefe en una entrevista y lo contrataron igual?",
+    "level": 2,
+    "tag": "laburo"
+  },
+  {
+    "id": "t115",
+    "text": "¿Quién le tendría más miedo a la mamá de {novia}?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t116",
+    "text": "¿Quién le contaría a todos los detalles de una noche sin que nadie se los pida?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t117",
+    "text": "¿A quién echaron de un boliche y volvió a entrar por la puerta de atrás?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t118",
+    "text": "¿Quién se sabe todas las de la Mona y las canta mal igual?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t119",
+    "text": "¿Quién tiene más chances de ponerse de novio con alguien que conozca en esta despedida?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t120",
+    "text": "¿Con quién te irías a Carlos Paz sabiendo que volvés sin un peso?",
+    "level": 1,
+    "tag": "plata"
+  },
+  {
+    "id": "t121",
+    "text": "¿De quién se sospecha que es más chamuyo que acción?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t122",
+    "text": "¿Quién dice \"yo no tomo más\" y a la hora está bailando arriba de la barra?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t123",
+    "text": "¿Quién abandona el grupo cada vez que hay que organizar algo y vuelve para el asado?",
+    "level": 1,
+    "tag": "amistad"
+  },
+  {
+    "id": "t124",
+    "text": "¿Quién termina el casamiento chapando con alguien del catering?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t125",
+    "text": "¿Quién tiene más probabilidades de terminar en una fiesta swinger \"sin querer\"?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t126",
+    "text": "¿Quién guarda bolsas de supermercado adentro de otra bolsa como la abuela?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t127",
+    "text": "¿A quién le confiarías el celular de {novio} durante toda esta noche?",
+    "level": 2,
+    "tag": "amistad"
+  },
+  {
+    "id": "t128",
+    "text": "¿Quién pide \"un traguito\" de cada vaso y termina tomando más que todos?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t129",
+    "text": "¿Quién tiene el historial de incógnito más largo del grupo?",
+    "level": 3,
+    "tag": "habitos"
+  },
+  {
+    "id": "t130",
+    "text": "¿Quién siempre termina volviendo del boliche en el auto de alguien que no conoce?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t131",
+    "text": "¿Quién va a llegar al civil cuando ya estén firmando?",
+    "level": 1,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t132",
+    "text": "¿Quién le contaría a {novia} algo de esta noche sin querer?",
+    "level": 2,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t133",
+    "text": "¿Quién sería capaz de ir al casamiento con la camiseta de la Selección abajo de la camisa?",
+    "level": 1,
+    "tag": "argentino"
+  },
+  {
+    "id": "t134",
+    "text": "¿Quién tuvo que pedir que le manden una foto para acordarse con quién estuvo?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t135",
+    "text": "¿Quién se hizo un tatuaje por una ex y ahora lo explica como \"un diseño\"?",
+    "level": 2,
+    "tag": "amor"
+  },
+  {
+    "id": "t136",
+    "text": "¿Quién llamó \"ma\" a la jefa en una reunión por Zoom?",
+    "level": 1,
+    "tag": "laburo"
+  },
+  {
+    "id": "t137",
+    "text": "¿Quién ya chapó en otra despedida en Carlos Paz y no se acuerda con quién?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t138",
+    "text": "¿Quién se haría el boludo si le toca pagar la ronda?",
+    "level": 2,
+    "tag": "plata"
+  },
+  {
+    "id": "t139",
+    "text": "¿Quién es el primero en contestar en el grupo cuando hay chisme y el último cuando hay que pagar?",
+    "level": 2,
+    "tag": "amistad"
+  },
+  {
+    "id": "t140",
+    "text": "¿A quién es más probable que lo vea un suegro saliendo de un telo?",
+    "level": 3,
+    "tag": "casamiento"
+  },
+  {
+    "id": "t141",
+    "text": "¿Quién va a volver de esta despedida con más historias que fotos?",
+    "level": 2,
+    "tag": "noche"
+  },
+  {
+    "id": "t142",
+    "text": "¿Quién usa la misma camisa en todas las fotos de cumpleaños desde 2017?",
+    "level": 1,
+    "tag": "habitos"
+  },
+  {
+    "id": "t143",
+    "text": "¿Quién se mandó la peor cagada en pedo y no se acuerda, pero todos sí?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t144",
+    "text": "¿Quién tiene más chances de terminar esta noche en el jacuzzi de un hotel con desconocidos?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t145",
+    "text": "¿Quién se abriría un OnlyFans si mañana se queda sin laburo?",
+    "level": 3,
+    "tag": "laburo"
+  },
+  {
+    "id": "t146",
+    "text": "¿Quién mandó un audio hot y de fondo se escuchaba el noticiero?",
+    "level": 3,
+    "tag": "amor"
+  },
+  {
+    "id": "t147",
+    "text": "¿Quién sería capaz de traer forros a esta despedida \"por las dudas\"?",
+    "level": 3,
+    "tag": "noche"
+  },
+  {
+    "id": "t148",
+    "text": "¿Quién tiene más chances de mandarle un \"te extraño\" a la ex en pleno casamiento?",
+    "level": 2,
+    "tag": "amor"
+  }
+]

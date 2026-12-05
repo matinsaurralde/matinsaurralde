@@ -1,0 +1,849 @@
+{
+  "categories": [
+    {
+      "id": "chamuyo",
+      "name": "Chamuyo",
+      "emoji": "💬"
+    },
+    {
+      "id": "citas",
+      "name": "Citas desastrosas",
+      "emoji": "🌹"
+    },
+    {
+      "id": "joda",
+      "name": "Noches de joda",
+      "emoji": "🍻"
+    },
+    {
+      "id": "papelones",
+      "name": "Papelones",
+      "emoji": "🤦"
+    },
+    {
+      "id": "ex",
+      "name": "Exparejas",
+      "emoji": "💔"
+    },
+    {
+      "id": "secundario",
+      "name": "Secundario",
+      "emoji": "🎒"
+    },
+    {
+      "id": "vacaciones",
+      "name": "Vacaciones",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "mentiras",
+      "name": "Mentiras absurdas",
+      "emoji": "🤥"
+    },
+    {
+      "id": "suegros",
+      "name": "Suegros y familias",
+      "emoji": "👵"
+    },
+    {
+      "id": "inexplicables",
+      "name": "Situaciones inexplicables",
+      "emoji": "👽"
+    },
+    {
+      "id": "novio",
+      "name": "Anécdotas con el novio",
+      "emoji": "🤵"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "p001",
+      "category": "chamuyo",
+      "text": "¿Cuál fue la peor mentira que dijiste para levantarte a alguien?",
+      "level": 2
+    },
+    {
+      "id": "p002",
+      "category": "chamuyo",
+      "text": "¿Cuál fue tu peor intento de hacerte el interesante?",
+      "level": 2
+    },
+    {
+      "id": "p003",
+      "category": "chamuyo",
+      "text": "¿Alguna vez fingiste saber hacer algo para impresionar a una chica?",
+      "level": 1
+    },
+    {
+      "id": "p004",
+      "category": "chamuyo",
+      "text": "¿Cuál fue la compra más estúpida que hiciste para impresionar a alguien?",
+      "level": 2
+    },
+    {
+      "id": "p005",
+      "category": "chamuyo",
+      "text": "Pensá en la frase de chamuyo más berreta que usaste y que, increíblemente, funcionó.",
+      "level": 2
+    },
+    {
+      "id": "p006",
+      "category": "chamuyo",
+      "text": "¿Alguna vez dijiste que tenías un laburo o una carrera que no tenías para encarar a alguien?",
+      "level": 2
+    },
+    {
+      "id": "p007",
+      "category": "chamuyo",
+      "text": "Pensá en la vez que encaraste re confiado y te comiste el rechazo más humillante de tu vida.",
+      "level": 2
+    },
+    {
+      "id": "p008",
+      "category": "chamuyo",
+      "text": "¿Alguna vez le pediste a un amigo que te escriba los mensajes para chamuyar a alguien?",
+      "level": 1
+    },
+    {
+      "id": "p009",
+      "category": "chamuyo",
+      "text": "Pensá en ese audio de chamuyo de tres minutos que nunca tuvo respuesta.",
+      "level": 1
+    },
+    {
+      "id": "p010",
+      "category": "chamuyo",
+      "text": "¿Qué paso de baile o qué canción te mandaste para levantar y salió para el orto?",
+      "level": 2
+    },
+    {
+      "id": "p011",
+      "category": "chamuyo",
+      "text": "¿Alguna vez chamuyaste a dos chicas en el mismo boliche, la misma noche? ¿Cómo terminó?",
+      "level": 3
+    },
+    {
+      "id": "p012",
+      "category": "chamuyo",
+      "text": "¿Alguna vez te hiciste pasar por otro (o usaste la historia de un amigo) para levantar?",
+      "level": 2
+    },
+    {
+      "id": "p013",
+      "category": "citas",
+      "text": "Pensá en la peor cita que tuviste en tu vida.",
+      "level": 1
+    },
+    {
+      "id": "p014",
+      "category": "citas",
+      "text": "¿Alguna vez te escapaste de una cita?",
+      "level": 2
+    },
+    {
+      "id": "p015",
+      "category": "citas",
+      "text": "¿Alguna vez inventaste una excusa completamente absurda para no salir con alguien?",
+      "level": 1
+    },
+    {
+      "id": "p016",
+      "category": "citas",
+      "text": "¿Cuál fue la cita en la que no te alcanzó la plata para pagar?",
+      "level": 2
+    },
+    {
+      "id": "p017",
+      "category": "citas",
+      "text": "Pensá en una cita de app donde la otra persona no se parecía en nada a las fotos (o vos no te parecías a las tuyas).",
+      "level": 2
+    },
+    {
+      "id": "p018",
+      "category": "citas",
+      "text": "¿Alguna vez te descompusiste o te pasó algo asqueroso en plena cita?",
+      "level": 2
+    },
+    {
+      "id": "p019",
+      "category": "citas",
+      "text": "¿Cuál fue la cita en la que apareció alguien que no tenía que aparecer? Un ex, tu vieja, un amigo en pedo...",
+      "level": 2
+    },
+    {
+      "id": "p020",
+      "category": "citas",
+      "text": "¿Alguna vez llevaste a alguien a un lugar «re romántico» que resultó ser un desastre?",
+      "level": 1
+    },
+    {
+      "id": "p021",
+      "category": "citas",
+      "text": "Pensá en una cita que terminó con vos volviendo solo en bondi a las 4 de la mañana.",
+      "level": 2
+    },
+    {
+      "id": "p022",
+      "category": "citas",
+      "text": "¿Alguna vez te dejaron plantado y vos igual esperaste como un boludo?",
+      "level": 1
+    },
+    {
+      "id": "p023",
+      "category": "citas",
+      "text": "¿Cuál fue la cita que terminó en algo que jamás le contarías a tu vieja?",
+      "level": 3
+    },
+    {
+      "id": "p024",
+      "category": "joda",
+      "text": "Pensá en una noche que empezó con un plan tranquilo y terminó en cualquier cosa.",
+      "level": 1
+    },
+    {
+      "id": "p025",
+      "category": "joda",
+      "text": "¿Alguna vez te despertaste en un lugar y no entendías cómo habías llegado?",
+      "level": 3
+    },
+    {
+      "id": "p026",
+      "category": "joda",
+      "text": "¿Cuál fue tu primera borrachera y cómo terminó?",
+      "level": 2
+    },
+    {
+      "id": "p027",
+      "category": "joda",
+      "text": "¿Alguna vez te sacaron del boliche los patovicas? ¿Por qué?",
+      "level": 2
+    },
+    {
+      "id": "p028",
+      "category": "joda",
+      "text": "¿Cuál fue tu peor malentendido en un boliche?",
+      "level": 1
+    },
+    {
+      "id": "p029",
+      "category": "joda",
+      "text": "Pensá en un after que se fue completamente de las manos.",
+      "level": 3
+    },
+    {
+      "id": "p030",
+      "category": "joda",
+      "text": "¿Alguna vez perdiste el celu, la billetera o las llaves (o todo junto) en una noche de joda?",
+      "level": 1
+    },
+    {
+      "id": "p031",
+      "category": "joda",
+      "text": "Pensá en una previa que terminó siendo mejor que el boliche... o que terminó en la guardia.",
+      "level": 2
+    },
+    {
+      "id": "p032",
+      "category": "joda",
+      "text": "¿Qué hiciste en pedo que al otro día tuviste que ir a pedir perdón?",
+      "level": 3
+    },
+    {
+      "id": "p033",
+      "category": "joda",
+      "text": "¿Alguna vez terminaste en otra ciudad sin haberlo planeado?",
+      "level": 2
+    },
+    {
+      "id": "p034",
+      "category": "joda",
+      "text": "Pensá en la vez que vomitaste en el peor lugar posible.",
+      "level": 3
+    },
+    {
+      "id": "p035",
+      "category": "joda",
+      "text": "¿Qué mensaje mandaste a las 5 de la mañana que te gustaría borrar de la historia?",
+      "level": 3
+    },
+    {
+      "id": "p036",
+      "category": "papelones",
+      "text": "¿Alguna vez te confundiste el nombre de una persona en un momento importante?",
+      "level": 1
+    },
+    {
+      "id": "p037",
+      "category": "papelones",
+      "text": "¿Alguna vez mandaste un mensaje a la persona equivocada?",
+      "level": 2
+    },
+    {
+      "id": "p038",
+      "category": "papelones",
+      "text": "¿Cuál fue tu papelón más grande en un casamiento o en un cumple de quince?",
+      "level": 1
+    },
+    {
+      "id": "p039",
+      "category": "papelones",
+      "text": "Pensá en la vez que te caíste o se te rompió el pantalón delante de mucha gente.",
+      "level": 1
+    },
+    {
+      "id": "p040",
+      "category": "papelones",
+      "text": "¿Alguna vez saludaste con toda la confianza a alguien que no te conocía?",
+      "level": 1
+    },
+    {
+      "id": "p041",
+      "category": "papelones",
+      "text": "¿Cuál fue el papelón más grande que te mandaste en un laburo?",
+      "level": 2
+    },
+    {
+      "id": "p042",
+      "category": "papelones",
+      "text": "¿Alguna vez te agarraron hablando mal de alguien que estaba justo atrás tuyo?",
+      "level": 2
+    },
+    {
+      "id": "p043",
+      "category": "papelones",
+      "text": "¿Qué foto, audio o historia subiste por error?",
+      "level": 2
+    },
+    {
+      "id": "p044",
+      "category": "papelones",
+      "text": "¿Alguna vez tapaste el inodoro en una casa ajena? ¿Qué hiciste?",
+      "level": 2
+    },
+    {
+      "id": "p045",
+      "category": "papelones",
+      "text": "Pensá en la vez que arrancaste a cantar o a dar un discurso y nadie te siguió.",
+      "level": 1
+    },
+    {
+      "id": "p046",
+      "category": "papelones",
+      "text": "¿Qué anécdota tuya jamás debería aparecer en un discurso de casamiento?",
+      "level": 3
+    },
+    {
+      "id": "p047",
+      "category": "papelones",
+      "text": "¿Alguna vez te agarraron en una situación íntima (o casi)? ¿Quién?",
+      "level": 3
+    },
+    {
+      "id": "p048",
+      "category": "ex",
+      "text": "¿Qué fue lo más ridículo que hiciste por celos?",
+      "level": 2
+    },
+    {
+      "id": "p049",
+      "category": "ex",
+      "text": "¿Cuál fue la forma más absurda en la que cortaste (o te cortaron)?",
+      "level": 1
+    },
+    {
+      "id": "p050",
+      "category": "ex",
+      "text": "¿Alguna vez stalkeaste a una ex hasta likear sin querer una foto de hace cinco años?",
+      "level": 2
+    },
+    {
+      "id": "p051",
+      "category": "ex",
+      "text": "¿Alguna vez le pediste a una ex que te devuelva algo después de cortar? ¿Qué cosa?",
+      "level": 2
+    },
+    {
+      "id": "p052",
+      "category": "ex",
+      "text": "Pensá en la vez que le escribiste a una ex en pedo. ¿Qué le pusiste?",
+      "level": 3
+    },
+    {
+      "id": "p053",
+      "category": "ex",
+      "text": "¿Alguna vez volviste con una ex jurando que esta vez era distinto? ¿Cuánto duró?",
+      "level": 2
+    },
+    {
+      "id": "p054",
+      "category": "ex",
+      "text": "¿Cuál fue el regalo más ridículo que le hiciste a una ex?",
+      "level": 1
+    },
+    {
+      "id": "p055",
+      "category": "ex",
+      "text": "¿Alguna vez te cruzaste a una ex en el peor momento posible?",
+      "level": 1
+    },
+    {
+      "id": "p056",
+      "category": "ex",
+      "text": "¿Qué hiciste para darle celos a una ex que te salió como el orto?",
+      "level": 2
+    },
+    {
+      "id": "p057",
+      "category": "ex",
+      "text": "¿Cuál fue la relación más corta que tuviste y por qué se terminó?",
+      "level": 2
+    },
+    {
+      "id": "p058",
+      "category": "ex",
+      "text": "¿Alguna vez le pediste consejo a una ex sobre otra chica?",
+      "level": 2
+    },
+    {
+      "id": "p059",
+      "category": "secundario",
+      "text": "¿Cuál fue la mayor cagada que te mandaste en el viaje de egresados?",
+      "level": 2
+    },
+    {
+      "id": "p060",
+      "category": "secundario",
+      "text": "¿Alguna vez te mandaron a dirección o citaron a tus viejos? ¿Por qué?",
+      "level": 1
+    },
+    {
+      "id": "p061",
+      "category": "secundario",
+      "text": "Pensá en tu primer chape en una fiesta del colegio o en un cumple de quince.",
+      "level": 2
+    },
+    {
+      "id": "p062",
+      "category": "secundario",
+      "text": "¿Cuál fue el machete más elaborado que hiciste para una prueba?",
+      "level": 1
+    },
+    {
+      "id": "p063",
+      "category": "secundario",
+      "text": "¿Alguna vez te rateaste del colegio y te agarraron?",
+      "level": 1
+    },
+    {
+      "id": "p064",
+      "category": "secundario",
+      "text": "¿Cuál fue tu peor corte de pelo o tu peor etapa de la adolescencia?",
+      "level": 1
+    },
+    {
+      "id": "p065",
+      "category": "secundario",
+      "text": "¿De qué profe o compañera estabas perdidamente enamorado y qué hiciste al respecto?",
+      "level": 2
+    },
+    {
+      "id": "p066",
+      "category": "secundario",
+      "text": "¿Qué hiciste en un cumple de quince que todavía te recuerdan?",
+      "level": 2
+    },
+    {
+      "id": "p067",
+      "category": "secundario",
+      "text": "Pensá en la primera vez que intentaste entrar a un boliche siendo menor.",
+      "level": 1
+    },
+    {
+      "id": "p068",
+      "category": "secundario",
+      "text": "¿Alguna vez te mandaste una cagada en el colegio y la culpa se la comió otro?",
+      "level": 2
+    },
+    {
+      "id": "p069",
+      "category": "secundario",
+      "text": "¿Qué pasó en la habitación del hotel en Bariloche que no se puede contar?",
+      "level": 3
+    },
+    {
+      "id": "p070",
+      "category": "vacaciones",
+      "text": "¿Cuál fue el peor viaje que hiciste con amigos?",
+      "level": 1
+    },
+    {
+      "id": "p071",
+      "category": "vacaciones",
+      "text": "Pensá en un verano en la costa que terminó de la peor manera.",
+      "level": 2
+    },
+    {
+      "id": "p072",
+      "category": "vacaciones",
+      "text": "¿Alguna vez te quedaste sin un mango en un viaje y tuviste que rebuscártela?",
+      "level": 1
+    },
+    {
+      "id": "p073",
+      "category": "vacaciones",
+      "text": "¿Cuál fue el levante de vacaciones más insólito que tuviste?",
+      "level": 3
+    },
+    {
+      "id": "p074",
+      "category": "vacaciones",
+      "text": "¿Alguna vez te perdiste en otro país sin entender el idioma?",
+      "level": 1
+    },
+    {
+      "id": "p075",
+      "category": "vacaciones",
+      "text": "¿Qué pasó en Carlos Paz, Gesell o Mar del Plata que tendría que haber quedado ahí?",
+      "level": 2
+    },
+    {
+      "id": "p076",
+      "category": "vacaciones",
+      "text": "¿Alguna vez te insolaste, te intoxicaste o te picó algo y arruinaste el viaje?",
+      "level": 1
+    },
+    {
+      "id": "p077",
+      "category": "vacaciones",
+      "text": "Pensá en un camping que fue un desastre total.",
+      "level": 1
+    },
+    {
+      "id": "p078",
+      "category": "vacaciones",
+      "text": "¿Alguna vez perdiste un vuelo, un micro o el último bondi por boludo?",
+      "level": 1
+    },
+    {
+      "id": "p079",
+      "category": "vacaciones",
+      "text": "¿Cuál fue la compra más inútil que trajiste de un viaje?",
+      "level": 1
+    },
+    {
+      "id": "p080",
+      "category": "vacaciones",
+      "text": "¿Alguna vez compartiste habitación en una situación incomodísima?",
+      "level": 3
+    },
+    {
+      "id": "p081",
+      "category": "mentiras",
+      "text": "¿Cuál fue la mentira más absurda que sostuviste durante meses?",
+      "level": 2
+    },
+    {
+      "id": "p082",
+      "category": "mentiras",
+      "text": "¿Alguna vez dijiste que estabas enfermo para faltar y te escracharon en redes?",
+      "level": 2
+    },
+    {
+      "id": "p083",
+      "category": "mentiras",
+      "text": "¿Cuál fue la excusa más ridícula que les diste a tus viejos para volver tarde?",
+      "level": 1
+    },
+    {
+      "id": "p084",
+      "category": "mentiras",
+      "text": "¿Alguna vez mentiste sobre tu edad o de dónde eras y se te complicó sostenerlo?",
+      "level": 2
+    },
+    {
+      "id": "p085",
+      "category": "mentiras",
+      "text": "Pensá en una mentira chiquita que se fue agrandando hasta convertirse en un quilombo.",
+      "level": 1
+    },
+    {
+      "id": "p086",
+      "category": "mentiras",
+      "text": "¿Alguna vez dijiste que conocías una banda, una peli o un libro y te pidieron detalles?",
+      "level": 1
+    },
+    {
+      "id": "p087",
+      "category": "mentiras",
+      "text": "¿Alguna vez vendiste humo sobre un viaje o una experiencia que nunca hiciste?",
+      "level": 1
+    },
+    {
+      "id": "p088",
+      "category": "mentiras",
+      "text": "¿Qué excusa inventaste para zafar de un evento familiar?",
+      "level": 1
+    },
+    {
+      "id": "p089",
+      "category": "mentiras",
+      "text": "¿Alguna vez inventaste que tenías novia para sacarte a alguien de encima?",
+      "level": 2
+    },
+    {
+      "id": "p090",
+      "category": "mentiras",
+      "text": "¿Cuál fue la mentira que dijiste en pedo y al otro día tuviste que sostener?",
+      "level": 2
+    },
+    {
+      "id": "p091",
+      "category": "mentiras",
+      "text": "¿Qué mentira le dijiste a una ex que todavía hoy no sabe que era mentira?",
+      "level": 3
+    },
+    {
+      "id": "p092",
+      "category": "suegros",
+      "text": "¿Cuál fue tu peor papelón frente a los padres de una pareja?",
+      "level": 2
+    },
+    {
+      "id": "p093",
+      "category": "suegros",
+      "text": "¿Alguna vez te agarraron los viejos de una novia en una situación comprometedora?",
+      "level": 3
+    },
+    {
+      "id": "p094",
+      "category": "suegros",
+      "text": "Pensá en un asado familiar donde dijiste algo que no tenías que decir.",
+      "level": 2
+    },
+    {
+      "id": "p095",
+      "category": "suegros",
+      "text": "¿Alguna vez te pusiste a hablar de política o de fútbol con un suegro y salió mal?",
+      "level": 1
+    },
+    {
+      "id": "p096",
+      "category": "suegros",
+      "text": "¿Qué hizo tu abuela, tu vieja o tu tía que te hizo pasar la peor vergüenza delante de alguien?",
+      "level": 1
+    },
+    {
+      "id": "p097",
+      "category": "suegros",
+      "text": "¿Alguna vez rompiste algo en la casa de los viejos de una novia?",
+      "level": 1
+    },
+    {
+      "id": "p098",
+      "category": "suegros",
+      "text": "¿Cuál fue la comida que te tuviste que bancar en lo de una suegra aunque la odiabas?",
+      "level": 1
+    },
+    {
+      "id": "p099",
+      "category": "suegros",
+      "text": "¿Alguna vez te quedaste a dormir en lo de una novia y te tuviste que esconder o escapar?",
+      "level": 2
+    },
+    {
+      "id": "p100",
+      "category": "suegros",
+      "text": "Pensá en la vez que tus viejos encontraron algo que no tenían que encontrar.",
+      "level": 3
+    },
+    {
+      "id": "p101",
+      "category": "suegros",
+      "text": "¿Qué mentira le dijiste a un suegro para caerle bien?",
+      "level": 2
+    },
+    {
+      "id": "p102",
+      "category": "suegros",
+      "text": "¿Alguna vez tu familia contó una anécdota tuya delante de una pareja y quisiste desaparecer?",
+      "level": 2
+    },
+    {
+      "id": "p103",
+      "category": "inexplicables",
+      "text": "¿Cuál es la situación más bizarra que te pasó en el bondi?",
+      "level": 1
+    },
+    {
+      "id": "p104",
+      "category": "inexplicables",
+      "text": "¿Alguna vez te pasó algo en el chino de la esquina que nadie te cree?",
+      "level": 1
+    },
+    {
+      "id": "p105",
+      "category": "inexplicables",
+      "text": "Pensá en algo que te pasó y que hasta hoy no tiene explicación lógica.",
+      "level": 1
+    },
+    {
+      "id": "p106",
+      "category": "inexplicables",
+      "text": "¿Alguna vez te confundieron con otra persona y le seguiste la corriente?",
+      "level": 2
+    },
+    {
+      "id": "p107",
+      "category": "inexplicables",
+      "text": "¿Cuál fue el lugar más raro donde te quedaste dormido?",
+      "level": 1
+    },
+    {
+      "id": "p108",
+      "category": "inexplicables",
+      "text": "¿Alguna vez terminaste en un cumple o un casamiento de gente que no conocías?",
+      "level": 2
+    },
+    {
+      "id": "p109",
+      "category": "inexplicables",
+      "text": "¿Cuál fue el encuentro más insólito que tuviste con la policía?",
+      "level": 2
+    },
+    {
+      "id": "p110",
+      "category": "inexplicables",
+      "text": "¿Alguna vez te hiciste amigo de un desconocido una noche y nunca más lo viste?",
+      "level": 1
+    },
+    {
+      "id": "p111",
+      "category": "inexplicables",
+      "text": "Pensá en la vez que un animal te arruinó el día: un perro, un gato, una paloma, lo que sea.",
+      "level": 1
+    },
+    {
+      "id": "p112",
+      "category": "inexplicables",
+      "text": "¿Qué te pasó en un Uber o en un taxi que todavía no podés creer?",
+      "level": 2
+    },
+    {
+      "id": "p113",
+      "category": "inexplicables",
+      "text": "¿Cuál fue la situación más incómoda que viviste en un baño público?",
+      "level": 3
+    },
+    {
+      "id": "p114",
+      "category": "novio",
+      "text": "Pensá en la primera vez que saliste de joda con {novio}.",
+      "level": 1
+    },
+    {
+      "id": "p115",
+      "category": "novio",
+      "text": "¿Cuál fue la peor idea que tuvieron con {novio}?",
+      "level": 2
+    },
+    {
+      "id": "p116",
+      "category": "novio",
+      "text": "¿Alguna vez {novio} te salvó de un papelón (o vos a él)?",
+      "level": 1
+    },
+    {
+      "id": "p117",
+      "category": "novio",
+      "text": "¿Qué viaje con {novio} terminó en cualquier cosa?",
+      "level": 2
+    },
+    {
+      "id": "p118",
+      "category": "novio",
+      "text": "¿Cuál fue el peor consejo de chamuyo que te dio {novio}?",
+      "level": 1
+    },
+    {
+      "id": "p119",
+      "category": "novio",
+      "text": "Pensá en la vez que se metieron en un quilombo con {novio} y tuvieron que zafar como pudieron.",
+      "level": 2
+    },
+    {
+      "id": "p120",
+      "category": "novio",
+      "text": "¿Qué se mandaron con {novio} en el secundario o en la facu que sus viejos todavía no saben?",
+      "level": 3
+    },
+    {
+      "id": "p121",
+      "category": "novio",
+      "text": "¿Cuál fue la vez que más te reíste con {novio}... o de {novio}?",
+      "level": 1
+    },
+    {
+      "id": "p122",
+      "category": "novio",
+      "text": "¿Alguna vez {novio} te dejó tirado en una noche de joda?",
+      "level": 2
+    },
+    {
+      "id": "p123",
+      "category": "novio",
+      "text": "¿Qué te dijo {novio} la primera vez que te habló de {novia}?",
+      "level": 1
+    },
+    {
+      "id": "p124",
+      "category": "novio",
+      "text": "Pensá en un partido de fútbol 5 con {novio} que terminó en pelea.",
+      "level": 1
+    },
+    {
+      "id": "p125",
+      "category": "novio",
+      "text": "Pensá en la peor previa que armaron con {novio}.",
+      "level": 2
+    },
+    {
+      "id": "p126",
+      "category": "novio",
+      "text": "¿Qué anécdota con {novio} jamás debería aparecer en el discurso del casamiento?",
+      "level": 3
+    }
+  ],
+  "starters": [
+    "Una vez, en un cumple de quince...",
+    "Nadie sabe que en el viaje de egresados...",
+    "Era la primera cita y yo...",
+    "Todo empezó con un «tomamos una y nos vamos»...",
+    "Me desperté en un lugar que no conocía y...",
+    "Le juré que sabía hacerlo, pero...",
+    "Mi vieja todavía cree que...",
+    "Estaba en el bondi cuando...",
+    "En la casa de los viejos de mi ex...",
+    "Fue un verano en Carlos Paz...",
+    "Mandé un audio que no era para esa persona y...",
+    "El patovica me miró y...",
+    "En la facu, el día de un parcial...",
+    "Tenía 16 años y...",
+    "Para levantarme a una chica, dije que...",
+    "Me hice el boludo, pero...",
+    "No me acuerdo de cómo llegué, pero...",
+    "Con {novio} una vez...",
+    "Mi abuela me agarró justo cuando...",
+    "Fui al chino a las 3 de la mañana y...",
+    "Lo peor no fue que me cortara, sino que...",
+    "Me clavó el visto, así que yo...",
+    "Estábamos en la previa y alguien dijo...",
+    "Todavía tengo la cicatriz de la vez que...",
+    "Nos paró la policía y...",
+    "En el casamiento de un primo...",
+    "Hasta el día de hoy no entiendo cómo...",
+    "Me pareció una idea brillante, hasta que...",
+    "Me agarraron con las manos en la masa cuando...",
+    "Le dije a mi suegro que..."
+  ]
+}

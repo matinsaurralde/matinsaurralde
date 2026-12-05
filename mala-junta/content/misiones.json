@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "m001",
+    "text": "Encontrá a alguien que cumpla años el mismo mes que vos.",
+    "difficulty": "facil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m002",
+    "text": "Conocé a alguien que tenga exactamente tu mismo nombre.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m003",
+    "text": "Encontrá a alguien que sea de tu misma ciudad pero que nunca hayas visto.",
+    "difficulty": "facil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m004",
+    "text": "Encontrá a alguien que haya nacido el mismo día que vos (día y mes).",
+    "difficulty": "legendaria",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m005",
+    "text": "Encontrá a alguien que haya estudiado la misma carrera que vos.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m006",
+    "text": "Encontrá a alguien que tenga el mismo apellido que uno de tus amigos.",
+    "difficulty": "dificil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m007",
+    "text": "Encontrá a alguien con quien compartas tres coincidencias inesperadas.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m008",
+    "text": "Encontrá a alguien que sea del mismo club que vos y armen un canto juntos.",
+    "difficulty": "facil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m009",
+    "text": "Encontrá a alguien que trabaje de exactamente lo mismo que vos.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m010",
+    "text": "Encontrá a alguien que haya ido a tu misma escuela.",
+    "difficulty": "legendaria",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m011",
+    "text": "Con otro de la junta, encontrá a dos personas que se llamen igual que ustedes dos.",
+    "difficulty": "legendaria",
+    "type": "coincidencias",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m012",
+    "text": "Encontrá a alguien que se llame igual que {novia} y contale que es tocaya de la futura esposa.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m013",
+    "text": "Encontrá a alguien que tenga exactamente la misma edad que {novio}.",
+    "difficulty": "facil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m014",
+    "text": "Encontrá a alguien que tenga tu mismo signo y tu mismo ascendente.",
+    "difficulty": "dificil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m015",
+    "text": "Encontrá a alguien que se llame igual que tu viejo o tu vieja.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m016",
+    "text": "Con otro de la junta, encuentren a alguien que viva en el barrio de alguno de los dos.",
+    "difficulty": "dificil",
+    "type": "coincidencias",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m017",
+    "text": "Encontrá a alguien que tenga el mismo celular, mismo modelo y mismo color que vos.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m018",
+    "text": "Conseguí el Instagram de una chica soltera de tu mismo signo, si ella quiere compartirlo.",
+    "difficulty": "dificil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m019",
+    "text": "Conseguí una recomendación de chamuyo de una persona que acabás de conocer.",
+    "difficulty": "facil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m020",
+    "text": "Tirale tu mejor frase de chamuyo a una chica pidiéndole que la puntúe del 1 al 10. Aceptá el puntaje.",
+    "difficulty": "facil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m021",
+    "text": "Conseguí que alguien te diga \"sos un caradura\" con una sonrisa.",
+    "difficulty": "intermedia",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m022",
+    "text": "Charlá tres minutos con alguien usando solo preguntas. Si afirmás algo, arrancás de cero.",
+    "difficulty": "intermedia",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m023",
+    "text": "Contale a una chica tu primera cita ideal en Carlos Paz y conseguí que la apruebe o la mejore.",
+    "difficulty": "intermedia",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m024",
+    "text": "Bailá un tema entero con alguien que conociste esta noche, si tiene ganas.",
+    "difficulty": "intermedia",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m025",
+    "text": "Conseguí que una chica te escriba la bio de app de citas ideal para vos en 3 frases.",
+    "difficulty": "facil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m026",
+    "text": "Inventá un piropo respetuoso sobre Carlos Paz y conseguí que alguien se ría con él.",
+    "difficulty": "facil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m027",
+    "text": "Con otro de la junta, hacé de celestino: presentale a alguien con quien haya onda de verdad.",
+    "difficulty": "intermedia",
+    "type": "chamuyo",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m028",
+    "text": "Que alguien que conociste más temprano te salude por iniciativa propia en otro lugar de la noche.",
+    "difficulty": "dificil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m029",
+    "text": "Conseguí que una chica te cuente el mejor chamuyo que le tiraron en su vida.",
+    "difficulty": "facil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m030",
+    "text": "Conseguí que una chica te diga tu mejor ángulo para una foto.",
+    "difficulty": "facil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m031",
+    "text": "Conseguí el número de alguien que te parezca interesante, si quiere compartirlo. Confirma un amigo.",
+    "difficulty": "dificil",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m032",
+    "text": "Conseguí una cita para mañana en la Costanera (café, helado o aerosilla), si ella quiere.",
+    "difficulty": "legendaria",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m033",
+    "text": "Con otro de la junta, armen un dúo de chamuyo: uno presenta y el otro remata. Conseguí una risa genuina.",
+    "difficulty": "intermedia",
+    "type": "chamuyo",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m034",
+    "text": "Conseguí que alguien te pase su IG para mandarle una canción, si quiere compartirlo.",
+    "difficulty": "intermedia",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m035",
+    "text": "Conseguí que una chica te pida el Instagram a vos, sin que se lo ofrezcas.",
+    "difficulty": "legendaria",
+    "type": "chamuyo",
+    "mode": "solo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m036",
+    "text": "Conseguí que una persona que acabás de conocer te cuente su anécdota más graciosa de Carlos Paz.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m037",
+    "text": "Encontrá a alguien que tenga un tatuaje con una historia interesante y escuchala.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m038",
+    "text": "Encontrá a una persona extranjera y aprendé una expresión de su país.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m039",
+    "text": "Pedile a alguien que te recomiende una canción que no puede faltar en un casamiento.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m040",
+    "text": "Encontrá a alguien que esté celebrando un cumpleaños y sumate a un brindis si te invita.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m041",
+    "text": "Encontrá a alguien que pueda imitar el acento cordobés mejor que vos.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m042",
+    "text": "Encontrá a una pareja que lleve más de diez años junta y pediles un consejo matrimonial para {novio}.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m043",
+    "text": "Conseguí tres predicciones distintas de desconocidos sobre cómo va a ser la noche.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m044",
+    "text": "Conseguí que un desconocido te cuente cómo conoció a su pareja.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m045",
+    "text": "Conseguí que un cordobés te explique cuándo \"culiado\" es cariño y cuándo es bronca.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m046",
+    "text": "Con otro de la junta, consigan que otro grupo les cuente la peor despedida a la que fueron.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m047",
+    "text": "Conseguí que alguien te recomiende un lugar de Carlos Paz que no sale en Google.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m048",
+    "text": "Aprendete el nombre de 5 personas nuevas y recitáselos a la junta al final de la noche.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m049",
+    "text": "Conseguí que un mozo o barman te cuente lo más loco que vio en una despedida.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m050",
+    "text": "Conseguí que alguien que no conocés te dé un consejo de vida en una sola frase.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m051",
+    "text": "Conseguí que alguien de más de 60 te cuente cómo era Carlos Paz en su época.",
+    "difficulty": "dificil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m052",
+    "text": "Con otro de la junta, hagan reír a carcajadas a alguien de otro grupo con un chiste a dos voces.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m053",
+    "text": "Conseguí que alguien te enseñe a decir \"salud\" en tres idiomas distintos.",
+    "difficulty": "dificil",
+    "type": "social",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m054",
+    "text": "Con otro de la junta, entrevisten a un desconocido como si fuera un programa de la tele (sin grabar).",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m055",
+    "text": "Conseguí que alguien te enseñe un paso de baile.",
+    "difficulty": "facil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m056",
+    "text": "Conseguí que el DJ pase un tema que le pediste.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m057",
+    "text": "Lográ que el DJ salude por el micrófono a la despedida de {novio}.",
+    "difficulty": "legendaria",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m058",
+    "text": "Con otro de la junta, armen un trencito de al menos 8 personas con gente que no es de la junta.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m059",
+    "text": "Bailá un cuarteto entero con alguien que sepa y aprendé a dar la vuelta.",
+    "difficulty": "facil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m060",
+    "text": "Con otro de la junta, consigan que un grupo que no conocen cante un estribillo a los gritos con ustedes.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m061",
+    "text": "Con otro de la junta, inventen una coreo de 8 tiempos en la pista y que alguien de afuera la copie.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m062",
+    "text": "Metete en una ronda de baile ajena y conseguí que te hagan lugar en el centro.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m063",
+    "text": "Conseguí que un patovica te diga cuál es su tema favorito del boliche.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m064",
+    "text": "Conseguí que alguien de otra despedida te preste su accesorio de cotillón por un tema.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m065",
+    "text": "Hacé que una despedida de soltera brinde (con lo que sea) con la de ustedes.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m066",
+    "text": "Ganá (o empatá) una batalla de baile improvisada contra alguien de otro grupo.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m067",
+    "text": "Conseguí que te saquen a bailar sin que vos lo propongas.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m068",
+    "text": "Con la junta, armen una ronda en la pista y sumen al medio a 3 desconocidos que se copen.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "grupo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m069",
+    "text": "Con la junta, hagan que un sector entero de la pista levante las manos al mismo tiempo.",
+    "difficulty": "legendaria",
+    "type": "boliche",
+    "mode": "grupo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m070",
+    "text": "Conseguí que un grupo de otra provincia te enseñe el canto de su despedida.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m071",
+    "text": "Que suene un tema de La Mona y estés bailándolo con alguien nacido en Córdoba.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m072",
+    "text": "Pedí un tema dedicado \"a todas las despedidas de Carlos Paz\" y que el DJ lo diga al micrófono.",
+    "difficulty": "legendaria",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m073",
+    "text": "Pasá por el Reloj Cucú y sacate una foto imitando al pajarito.",
+    "difficulty": "facil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m074",
+    "text": "Comé un lomito de madrugada en el lugar que te recomiende alguien de Carlos Paz.",
+    "difficulty": "facil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m075",
+    "text": "Sacate una foto en la Costanera con el lago de fondo pasada la medianoche.",
+    "difficulty": "facil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m076",
+    "text": "Conseguí que alguien de otro grupo te preste un objeto y devolvéselo antes de que termine la noche.",
+    "difficulty": "dificil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m077",
+    "text": "Hacé un trueque: algo tuyo chiquito por algo de otra persona (pulsera, sticker, gorra), si se copa.",
+    "difficulty": "intermedia",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m078",
+    "text": "Con la junta, consigan que un grupo desconocido los invite a su mesa o a su previa.",
+    "difficulty": "dificil",
+    "type": "aventura",
+    "mode": "grupo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m079",
+    "text": "Conseguí que alguien te cuente de qué va una obra de la temporada que vio en Carlos Paz.",
+    "difficulty": "facil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m080",
+    "text": "Con otro de la junta, consigan que un artista callejero los deje participar de su show.",
+    "difficulty": "dificil",
+    "type": "aventura",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m081",
+    "text": "Encontrá el lugar más insólito abierto a las 4 de la mañana y sacate una foto ahí.",
+    "difficulty": "intermedia",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m082",
+    "text": "Con otro de la junta, caminen tres cuadras de la San Martín y saluden a 10 grupos distintos.",
+    "difficulty": "intermedia",
+    "type": "aventura",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m083",
+    "text": "Con otro de la junta, consigan que un desconocido los dibuje a los dos en una servilleta.",
+    "difficulty": "intermedia",
+    "type": "aventura",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m084",
+    "text": "Con la junta, vean el amanecer frente al lago con al menos un desconocido que se haya sumado.",
+    "difficulty": "legendaria",
+    "type": "aventura",
+    "mode": "grupo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m085",
+    "text": "Conseguí que alguien que no conocés te regale un souvenir de Carlos Paz (imán, llavero, lo que sea).",
+    "difficulty": "dificil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m086",
+    "text": "Conseguí que un taxista o remisero te cuente su mejor historia de una despedida.",
+    "difficulty": "facil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m087",
+    "text": "Conseguí que alguien que conociste esta noche se sume con la junta al siguiente lugar.",
+    "difficulty": "intermedia",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m088",
+    "text": "Con otro de la junta, pidan a un desconocido que les arme el plan del resto de la noche y cúmplanlo.",
+    "difficulty": "dificil",
+    "type": "aventura",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m089",
+    "text": "Probá algo que nunca comiste por recomendación de alguien de Córdoba.",
+    "difficulty": "facil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m090",
+    "text": "Declarale tu amor eterno al lago San Roque en voz alta y conseguí que algún desconocido aplauda.",
+    "difficulty": "intermedia",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 3
+  },
+  {
+    "id": "m091",
+    "text": "Conseguí que un grupo que conociste hoy te invite a subir a la aerosilla con ellos mañana.",
+    "difficulty": "legendaria",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m092",
+    "text": "Encontrá a una persona que conozca a {novio} de algún lugar inesperado.",
+    "difficulty": "legendaria",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m093",
+    "text": "Encontrá a alguien con quien tengas un amigo en común, verificado en el momento.",
+    "difficulty": "facil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m094",
+    "text": "Conseguí que alguien te proponga trabajo, sociedad o un emprendimiento en menos de 5 minutos.",
+    "difficulty": "dificil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m095",
+    "text": "Con otro de la junta, funden con un desconocido una empresa imaginaria: nombre, rubro y eslogan.",
+    "difficulty": "facil",
+    "type": "networking",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m096",
+    "text": "Con otro de la junta, encuentren esta noche a un abogado, una médica y un contador.",
+    "difficulty": "dificil",
+    "type": "networking",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m097",
+    "text": "Conseguí que un desconocido te recomiende un plomero, gasista o electricista de confianza.",
+    "difficulty": "intermedia",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m098",
+    "text": "Encontrá a alguien que trabaje de algo que no sabías que existía.",
+    "difficulty": "facil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m099",
+    "text": "Conseguí que alguien te prometa un descuento en su laburo, aunque sea en joda.",
+    "difficulty": "facil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m100",
+    "text": "Encontrá a alguien que conozca a un famoso y escuchá la historia completa.",
+    "difficulty": "facil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m101",
+    "text": "Encontrá a alguien que pueda aportar algo para el casamiento de {novio} (DJ, foto, salón, torta).",
+    "difficulty": "intermedia",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m102",
+    "text": "Con otro de la junta, hagan un pitch de 30 segundos de un emprendimiento delirante y consigan un \"inversor\".",
+    "difficulty": "intermedia",
+    "type": "networking",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m103",
+    "text": "Hacé que dos desconocidos de grupos distintos se hagan amigos gracias a vos.",
+    "difficulty": "dificil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m104",
+    "text": "Con la junta, encuentren gente de 5 provincias distintas en un mismo lugar.",
+    "difficulty": "intermedia",
+    "type": "networking",
+    "mode": "grupo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m105",
+    "text": "Armá una cadena: que alguien te presente a alguien, que a su vez te presente a alguien más.",
+    "difficulty": "dificil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m106",
+    "text": "Conseguí que un desconocido te dé un consejo financiero, cuanto más delirante mejor.",
+    "difficulty": "facil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m107",
+    "text": "Encontrá a alguien que conozca a alguien de tu laburo.",
+    "difficulty": "legendaria",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m108",
+    "text": "Conseguí que el dueño o encargado de un bar te cuente cómo arrancó el negocio.",
+    "difficulty": "dificil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m109",
+    "text": "Con otro de la junta, consigan que un desconocido los contrate para algo, aunque sea en joda.",
+    "difficulty": "dificil",
+    "type": "networking",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m110",
+    "text": "Conseguí que otro grupo de amigos quiera brindar con ustedes.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m111",
+    "text": "Conseguí que otro grupo invente un apodo para {novio}.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m112",
+    "text": "Con la junta, consigan que otra despedida cante con ustedes una canción completa.",
+    "difficulty": "intermedia",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m113",
+    "text": "Con otro de la junta, consigan que un grupo desconocido vote cuál de los dos baila mejor.",
+    "difficulty": "intermedia",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m114",
+    "text": "Con la junta, hagan un pasillo de aplausos para un grupo que se va, si se copan.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m115",
+    "text": "Con otro de la junta, jueguen piedra, papel o tijera contra dos desconocidos al mejor de tres.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m116",
+    "text": "Con la junta, armen una batalla de cantitos contra otro grupo, con buena onda.",
+    "difficulty": "dificil",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m117",
+    "text": "Con otro de la junta, consigan que un desconocido adivine cuál de los dos tiene novia.",
+    "difficulty": "intermedia",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m118",
+    "text": "Con la junta, armen una ola en el boliche que cruce por lo menos a otro grupo.",
+    "difficulty": "intermedia",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m119",
+    "text": "Con otro de la junta, consigan que un desconocido les invente un nombre de banda de rock.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m120",
+    "text": "Con la junta, armen un coro de \"¡{novio}! ¡{novio}!\" al que se sumen al menos 10 personas ajenas.",
+    "difficulty": "dificil",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m121",
+    "text": "Con otro de la junta, desafíen a otro grupo a un metegol, pool o pulseada... y ganen.",
+    "difficulty": "dificil",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m122",
+    "text": "Con otro de la junta, armen con otro grupo un \"Yo nunca\" sin alcohol: el que lo hizo, aplaude.",
+    "difficulty": "intermedia",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m123",
+    "text": "Con la junta, consigan que otra despedida les regale algo de su cotillón.",
+    "difficulty": "dificil",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m124",
+    "text": "Con otro de la junta, canten a dúo en la calle o en el bar hasta que un desconocido aplauda.",
+    "difficulty": "intermedia",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m125",
+    "text": "Con la junta, consigan que la mesa de al lado brinde (con lo que sea) por {novio} y {novia}.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m126",
+    "text": "Con la junta, consigan que 3 grupos distintos firmen una servilleta con un deseo para {novio}.",
+    "difficulty": "legendaria",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m127",
+    "text": "Encontrá a alguien con la camiseta de un equipo de fútbol de otro país.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m128",
+    "text": "Encontrá a una chica que haya venido a Carlos Paz por una despedida de soltera.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m129",
+    "text": "Detectá una despedida de soltero que no tenga cotillón y confirmalo preguntando.",
+    "difficulty": "intermedia",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m130",
+    "text": "Encontrá a alguien vestido del color que elija la junta al arrancar la noche.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m131",
+    "text": "Adiviná de qué provincia es alguien solo por cómo habla, y confirmalo.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m132",
+    "text": "Con otro de la junta, adivinen la profesión de un desconocido en máximo tres intentos.",
+    "difficulty": "dificil",
+    "type": "observacion",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m133",
+    "text": "Encontrá a alguien que tenga puesto algo que diga \"Córdoba\".",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m134",
+    "text": "Encontrá a alguien con una prenda al revés sin darse cuenta y avisale con onda.",
+    "difficulty": "intermedia",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m135",
+    "text": "Adiviná el signo de alguien en máximo dos intentos.",
+    "difficulty": "dificil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 2
+  },
+  {
+    "id": "m136",
+    "text": "Encontrá a una persona que tenga exactamente las mismas zapatillas que vos.",
+    "difficulty": "intermedia",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m137",
+    "text": "Encontrá a alguien que esté festejando algo que no sea cumple ni despedida.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m138",
+    "text": "Adiviná la edad exacta de alguien que te desafíe a hacerlo.",
+    "difficulty": "dificil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m139",
+    "text": "Con la junta, encuentren a un grupo más numeroso que ustedes y armen un grito de guerra en común.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "grupo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m140",
+    "text": "Encontrá a alguien con un pin, sticker o remera de una banda de rock nacional.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m141",
+    "text": "Encontrá a alguien que use el mismo perfume que vos, y que te lo confirme.",
+    "difficulty": "legendaria",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m142",
+    "text": "Detectá quién es el novio o la novia de otra despedida antes de que te lo digan.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m143",
+    "text": "Con otro de la junta, encuentren a un grupo con remeras iguales y averigüen la historia.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m144",
+    "text": "Con otro de la junta, encuentren en el boliche a alguien que sea igualito a un famoso.",
+    "difficulty": "intermedia",
+    "type": "observacion",
+    "mode": "duo",
+    "groom": false,
+    "level": 1
+  },
+  {
+    "id": "m145",
+    "text": "Juntá consejos matrimoniales de 5 desconocidos distintos.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m146",
+    "text": "Encontrá a una pareja con más de 25 años de casados y pediles el secreto.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m147",
+    "text": "Conseguí que un grupo desconocido te cante \"¡que se case, que se case!\".",
+    "difficulty": "intermedia",
+    "type": "grupal",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m148",
+    "text": "Conseguí que una despedida de soltera brinde (con lo que sea) por vos y {novia}.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m149",
+    "text": "Conseguí la bendición de una abuela o un abuelo para tu casamiento.",
+    "difficulty": "dificil",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m150",
+    "text": "Lográ que el DJ te dedique un tema por tu casamiento.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m151",
+    "text": "Conseguí que alguien separado te dé el consejo que a él le hubiera servido.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m152",
+    "text": "Conseguí que un desconocido improvise un discurso de padrino para vos.",
+    "difficulty": "intermedia",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m153",
+    "text": "Juntá 3 recomendaciones de destino de luna de miel de gente que no conocés.",
+    "difficulty": "facil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m154",
+    "text": "Encontrá a alguien que se case el mismo año que vos.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m155",
+    "text": "Encontrá a alguien que conozca a {novia}.",
+    "difficulty": "legendaria",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m156",
+    "text": "Encontrá a alguien que se llame igual que {novia} y pedile que te desee suerte.",
+    "difficulty": "dificil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m157",
+    "text": "Conseguí que 10 personas ajenas a la junta griten \"¡Vivan los novios!\" al mismo tiempo.",
+    "difficulty": "dificil",
+    "type": "grupal",
+    "mode": "solo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m158",
+    "text": "Enseñale a un desconocido el tema con el que vas a entrar o bailar en el casamiento.",
+    "difficulty": "intermedia",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m159",
+    "text": "Conseguí que un mozo o barman te dé su mejor consejo para el primer año de casado.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m160",
+    "text": "Conseguí que alguien te prediga cuántos hijos vas a tener con {novia}.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m161",
+    "text": "Conseguí que un grupo desconocido te haga una \"ceremonia\" de despedida de la soltería.",
+    "difficulty": "dificil",
+    "type": "grupal",
+    "mode": "solo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m162",
+    "text": "Subite a la tarima (si está permitido) y agradecé a la junta en voz alta.",
+    "difficulty": "legendaria",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": true,
+    "level": 3
+  },
+  {
+    "id": "m163",
+    "text": "Conseguí que alguien de otra provincia te ofrezca dónde ir de luna de miel en su pago.",
+    "difficulty": "intermedia",
+    "type": "networking",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m164",
+    "text": "Encontrá a otro novio en su despedida y brinden juntos (con lo que sea) por el futuro.",
+    "difficulty": "intermedia",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m165",
+    "text": "Conseguí que alguien te escriba un deseo para el casamiento en una servilleta, y guardala.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m166",
+    "text": "Conseguí que un músico o artista callejero te dedique una canción.",
+    "difficulty": "dificil",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m167",
+    "text": "Encontrá a alguien que haya ido a un casamiento en Carlos Paz y que te cuente lo mejor de la fiesta.",
+    "difficulty": "intermedia",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m168",
+    "text": "Que la junta te haga un pasillo de honor en la pista y que se sumen desconocidos.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m169",
+    "text": "Con la junta, consigan que todo un bar aplauda por tu casamiento.",
+    "difficulty": "dificil",
+    "type": "grupal",
+    "mode": "grupo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m170",
+    "text": "Encontrá a una pareja que se haya conocido en Carlos Paz y escuchá la historia.",
+    "difficulty": "dificil",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m171",
+    "text": "Encontrá a alguien que se haya casado el mismo día y mes que vas a casarte vos.",
+    "difficulty": "legendaria",
+    "type": "coincidencias",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m172",
+    "text": "Encontrá a alguien con anillo de casado y preguntale qué fue lo mejor del primer año.",
+    "difficulty": "facil",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m173",
+    "text": "Conseguí que un grupo de otra provincia te cuente una tradición de casamiento de su lugar.",
+    "difficulty": "intermedia",
+    "type": "networking",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m174",
+    "text": "Conseguí que alguien te dé un tip para el discurso del casamiento.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m175",
+    "text": "Con otro de la junta, consigan que un grupo desconocido brinde (con lo que sea) por {novia}.",
+    "difficulty": "facil",
+    "type": "grupal",
+    "mode": "duo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m176",
+    "text": "Bailá el \"último tema de soltero\" con toda la junta en el centro de la pista.",
+    "difficulty": "facil",
+    "type": "boliche",
+    "mode": "grupo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m177",
+    "text": "Conseguí que un extranjero te felicite por el casamiento en su idioma.",
+    "difficulty": "dificil",
+    "type": "networking",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m178",
+    "text": "Pasá por el Reloj Cucú y grabá con la junta un video saludo para {novia}.",
+    "difficulty": "facil",
+    "type": "aventura",
+    "mode": "grupo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m179",
+    "text": "Conseguí que la despedida más grande del lugar te dedique un cántico.",
+    "difficulty": "dificil",
+    "type": "boliche",
+    "mode": "solo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m180",
+    "text": "Adiviná en tres intentos cuántos años de casados tiene una pareja.",
+    "difficulty": "intermedia",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m181",
+    "text": "Conseguí que alguien te cuente el peor desastre de un casamiento y cómo lo salvaron.",
+    "difficulty": "facil",
+    "type": "social",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m182",
+    "text": "Encontrá a alguien que trabaje en eventos o casamientos y sacale un tip para la fiesta.",
+    "difficulty": "intermedia",
+    "type": "networking",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  },
+  {
+    "id": "m183",
+    "text": "Encontrá a alguien que haya tenido una despedida más loca que la tuya y escuchá la historia.",
+    "difficulty": "intermedia",
+    "type": "observacion",
+    "mode": "solo",
+    "groom": true,
+    "level": 2
+  },
+  {
+    "id": "m184",
+    "text": "Conseguí que alguien que acabás de conocer te enseñe un paso para lucirte en el vals.",
+    "difficulty": "intermedia",
+    "type": "aventura",
+    "mode": "solo",
+    "groom": true,
+    "level": 1
+  }
+]
