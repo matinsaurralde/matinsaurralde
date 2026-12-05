@@ -106,6 +106,7 @@ export function Tribunal(props: GameProps) {
             <Bar key={id} value={c} max={max} color={meta.color} delay={900 + i * 120} label={nameOf(view, id)} />
           ))}
         </div>
+        <p className="mt-2 text-center text-xs font-semibold text-bone/40">Los que votaron con el tribunal suman 100, pero se acreditan al final del juego para no delatar a nadie.</p>
         {view.me?.isHost && p.accused.length > 0 && (
           <button className="btn mt-6 w-full border-2 border-tribunal text-tribunal" disabled={busy} onClick={() => send({ type: "startVerdict" })} data-testid="start-verdict">
             ⚖️ Votar veredicto

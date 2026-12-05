@@ -146,15 +146,18 @@ export const groomOf = (s: RoomState) => activePlayers(s).find((p) => p.isGroom)
 /** Adds a player. Returns the player id. Token hash is computed by the caller. */
 export function addPlayer(
   s: RoomState,
-  opts: { name: string; tokenHash: string; wantsGroom?: boolean },
+  opts: { name: string; tokenHash: string; wantsGroom?: boolean; reclaim?: boolean },
   presence: Presence,
   now: number,
 ): { playerId: string; reclaimed: boolean } {
   const name = cleanName(opts.name);
+  if ((s.kickedNames ?? []).includes(norm(name))) throw new GameError("El anfitrión te sacó de la sala. Hablalo con él.", 403);
   const existing = activePlayers(s).find((p) => norm(p.name) === norm(name));
   if (existing) {
     const last = presence[existing.id] ?? 0;
     if (now - last < ONLINE_MS) throw new GameError("Ese nombre ya está jugando. Elegí otro (o un apodo).", 409);
+    // Only hand over the identity when the person explicitly says it's them.
+    if (!opts.reclaim) throw new GameError("RECLAIM", 409);
     // Same person on a new phone / cleared browser: hand over the identity.
     existing.tokenHash = opts.tokenHash;
     return { playerId: existing.id, reclaimed: true };
@@ -284,6 +287,7 @@ function buildDespedidaPlaylist(rounds: number): { game: SyncGame; rounds: numbe
 
 /** Called when the current game block finished its rounds. */
 function finishBlock(s: RoomState, now: number) {
+  flushTribunal(s);
   if (s.mode === "despedida") {
     s.playlistIdx++;
     while (s.playlistIdx < s.playlist.length) {
@@ -314,6 +318,16 @@ function connected(s: RoomState, presence: Presence, now: number) {
   return activePlayers(s).filter((p) => now - (presence[p.id] ?? 0) < ONLINE_MS);
 }
 
+export function phaseKey(s: RoomState): string {
+  const p = s.phase as Record<string, unknown>;
+  return [p.kind, p.round ?? "", p.idx ?? "", p.qid ?? "", p.step ?? ""].join(":");
+}
+
+function flushTribunal(s: RoomState) {
+  for (const [pid, pts] of Object.entries(s.pendingTribunal ?? {})) if (s.players[pid]) add(s, pid, "tribunal", pts);
+  s.pendingTribunal = {};
+}
+
 // ---------------------------------------------------------------- reveals / scoring
 function add(s: RoomState, pid: string, game: GameKey, pts: number) {
   if (!s.scores[pid]) s.scores[pid] = emptyScores();
@@ -326,7 +340,7 @@ function revealTribunal(s: RoomState, now: number) {
   if (p.kind !== "tribunal" || p.step !== "vote") return;
   const counts: Record<string, number> = {};
   for (const [voter, target] of Object.entries(p.votes)) {
-    if (!s.players[target]) continue;
+    if (!s.players[target] || s.players[target].kicked || !s.players[voter] || s.players[voter].kicked) continue;
     counts[target] = (counts[target] ?? 0) + 1;
     stat(s, voter).participation++;
   }
@@ -335,7 +349,9 @@ function revealTribunal(s: RoomState, now: number) {
   for (const [t, c] of Object.entries(counts)) stat(s, t).votesReceived += c;
   for (const a of accused) stat(s, a).timesAccused++;
   // Voting with the tribunal (for the accused) earns points.
-  for (const [voter, target] of Object.entries(p.votes)) if (accused.includes(target)) add(s, voter, "tribunal", 100);
+  s.pendingTribunal ??= {};
+  for (const [voter, target] of Object.entries(p.votes))
+    if (accused.includes(target)) s.pendingTribunal[voter] = (s.pendingTribunal[voter] ?? 0) + 100;
   p.counts = counts;
   p.accused = accused;
   p.step = "reveal";
@@ -592,6 +608,11 @@ const HOST_ONLY = new Set<Action["type"]>([
   "startGuessing",
 ]);
 
+const PHASE_BOUND = new Set<Action["type"]>([
+  "next", "closeVoting", "skip", "startVerdict", "startGuessing",
+  "vote", "verdict", "dilemaVote", "quizAnswer", "quizJudge", "quizConfirm", "quizSkip", "guess",
+]);
+
 function requireTarget(s: RoomState, id: unknown): string {
   if (typeof id !== "string" || !s.players[id] || s.players[id].kicked) throw new GameError("Jugador inválido");
   return id;
@@ -610,6 +631,11 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
   if (!a || typeof a !== "object" || typeof a.type !== "string") throw new GameError("Acción inválida");
   if (HOST_ONLY.has(a.type) && s.hostId !== actorId) throw new GameError("Eso lo maneja el anfitrión", 403);
   const p = s.phase;
+  // A retried / late action aimed at a phase that already changed is dropped.
+  if (typeof a.at === "string" && a.at !== phaseKey(s) && PHASE_BOUND.has(a.type)) {
+    if (HOST_ONLY.has(a.type)) return;
+    throw new GameError("Esa ronda ya cambió", 409);
+  }
 
   switch (a.type) {
     // ---------------- host controls
@@ -628,8 +654,11 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
       if (a.mode !== "libre" && a.mode !== "despedida") throw new GameError("Modo inválido");
       s.mode = a.mode;
       if (a.mode === "despedida" && p.kind === "menu") {
-        s.playlist = buildDespedidaPlaylist(s.settings.rounds);
-        s.playlistIdx = -1;
+        // Resume where the night was; only rebuild when there's nothing left.
+        if (!s.playlist.length || s.playlistIdx >= s.playlist.length - 1) {
+          s.playlist = buildDespedidaPlaylist(s.settings.rounds);
+          s.playlistIdx = -1;
+        }
         finishBlock(s, now);
       }
       return;
@@ -637,6 +666,8 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
     case "startGame": {
       if (!["tribunal", "dilema", "quiz", "prontuario"].includes(a.game)) throw new GameError("Juego inválido");
       if (p.kind === "lobby") throw new GameError("Primero arrancá la partida");
+      if (p.kind !== "menu" && p.kind !== "end") return; // stale retry
+      flushTribunal(s);
       s.mode = "libre";
       s.paused = null;
       const rounds = typeof a.rounds === "number" ? Math.min(30, Math.max(1, Math.round(a.rounds))) : s.settings.rounds;
@@ -666,8 +697,8 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
       else if (p.kind === "tribunal" && p.step === "verdict") revealVerdict(s);
       else if (p.kind === "dilema" && p.step === "vote") revealDilema(s);
       else if (p.kind === "quiz" && p.step === "answer") {
-        if (p.groomAnswer === null) throw new GameError("Falta la respuesta del novio");
-        revealQuiz(s);
+        if (p.groomAnswer === null) advanceRound(s, now); // groom missing: move on, no points
+        else revealQuiz(s);
       } else if (p.kind === "prontuario" && p.step === "guess") revealProntuario(s);
       return;
     }
@@ -686,7 +717,10 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
         p.answers = {};
         p.groomAnswer = null;
         p.deadline = deadlineFrom(s, now, Math.max(s.settings.roundSeconds, 45));
+      } else if (p.kind === "tribunal" && p.step === "verdict") {
+        revealVerdict(s);
       } else if (p.kind === "tribunal" || p.kind === "dilema" || p.kind === "quiz" || p.kind === "prontuario") {
+        if (p.kind === "quiz" && p.step === "reveal") scoreQuiz(s, now);
         finishBlock(s, now);
       }
       return;
@@ -705,13 +739,14 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
     case "toMenu": {
       if (p.kind === "lobby") return;
       if (p.kind === "quiz" && p.step === "reveal") scoreQuiz(s, now);
-      s.mode = "libre";
+      flushTribunal(s);
       s.paused = null;
-      s.phase = { kind: "menu" };
+      s.phase = { kind: "menu" }; // keeps despedida progress: "Modo despedida" resumes it
       return;
     }
     case "endParty": {
       if (p.kind === "quiz" && p.step === "reveal") scoreQuiz(s, now);
+      flushTribunal(s);
       s.paused = null;
       s.phase = { kind: "end" };
       pushFeed(s, now, "Se terminó la despedida");
@@ -725,6 +760,8 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
       const id = requireTarget(s, a.playerId);
       if (id === actorId) throw new GameError("No te podés echar a vos mismo");
       s.players[id].kicked = true;
+      s.kickedNames = [...(s.kickedNames ?? []), norm(s.players[id].name)];
+      if (s.hostId === id) s.hostId = actorId;
       s.order = s.order.filter((x) => x !== id);
       delete s.missions.byPlayer[id];
       return;
@@ -836,7 +873,9 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
     case "confess": {
       if (p.kind !== "prontuario" || p.step !== "write") throw new GameError("Ahora no se reciben confesiones");
       const text = cleanText(a.text, 400, "Escribí tu anécdota");
-      const mine = Object.values(s.confessions).filter((c) => c.authorId === actorId).length;
+      const mine = Object.values(s.confessions).filter(
+        (c) => c.authorId === actorId && !s.revealedConfessions.includes(c.id),
+      ).length;
       if (mine >= 5) throw new GameError("Máximo 5 anécdotas por persona");
       // Dedupe double-taps: identical text from the same author is ignored.
       if (Object.values(s.confessions).some((c) => c.authorId === actorId && c.text === text)) return;

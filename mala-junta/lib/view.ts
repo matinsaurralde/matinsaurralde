@@ -12,7 +12,7 @@ import {
   TRIBUNAL_BY_ID,
   fill,
 } from "./content";
-import { MISSION_WEIGHT, ONLINE_MS, activePlayers, awards, groomOf, totals } from "./engine";
+import { MISSION_WEIGHT, ONLINE_MS, activePlayers, awards, groomOf, phaseKey, totals } from "./engine";
 import type { Presence, RoomState } from "./types";
 
 export function viewFor(s: RoomState, me: string, presence: Presence, now: number) {
@@ -109,7 +109,7 @@ export function viewFor(s: RoomState, me: string, presence: Presence, now: numbe
       mine:
         p.step === "write"
           ? Object.values(s.confessions)
-              .filter((c) => c.authorId === me)
+              .filter((c) => c.authorId === me && !s.revealedConfessions.includes(c.id))
               .sort((a, b) => a.createdAt - b.createdAt)
               .map((c) => ({ id: c.id, text: c.text, category: c.category ?? null }))
           : [],
@@ -178,6 +178,7 @@ export function viewFor(s: RoomState, me: string, presence: Presence, now: numbe
   return {
     code: s.code,
     version: s.version,
+    phaseKey: phaseKey(s),
     serverNow: now,
     me: meP ? { id: me, name: meP.name, isGroom: meP.isGroom, isHost } : null,
     settings: s.settings,

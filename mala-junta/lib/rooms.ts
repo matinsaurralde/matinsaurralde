@@ -41,14 +41,14 @@ export async function createParty(input: Partial<Settings> & { hostName?: string
   throw new GameError("No pude generar un código, probá de nuevo", 500);
 }
 
-export async function joinParty(rawCode: string, input: { name?: unknown; wantsGroom?: unknown }) {
+export async function joinParty(rawCode: string, input: { name?: unknown; wantsGroom?: unknown; reclaim?: unknown }) {
   const code = normalizeCode(rawCode);
   const store = getStore();
   const token = rid(24);
   const t = now();
   const presence = await store.presence(code);
   const res = await store.update(code, (s) =>
-    addPlayer(s, { name: String(input.name ?? ""), tokenHash: hash(token), wantsGroom: Boolean(input.wantsGroom) }, presence, t),
+    addPlayer(s, { name: String(input.name ?? ""), tokenHash: hash(token), wantsGroom: Boolean(input.wantsGroom), reclaim: input.reclaim === true }, presence, t),
   );
   if (!res) throw new GameError("No existe esa sala. Revisá el código.", 404);
   await store.heartbeat(code, res.result.playerId, t);

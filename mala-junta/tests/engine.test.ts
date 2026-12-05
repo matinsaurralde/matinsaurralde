@@ -55,8 +55,12 @@ describe("rooms", () => {
     const v2 = (await V(code, host)).phase as any;
     expect(v2.step).toBe("verdictReveal");
     expect(v2.verdict).toBe("inocente");
-    const lb = (await V(code, host)).leaderboard;
-    expect(lb.find((x) => x.id === target.playerId)!.tribunal).toBe(150 + 0 + 0);
+    // voting points are withheld until the block ends (no vote leak via leaderboard)
+    let lb = (await V(code, host)).leaderboard;
+    expect(lb.find((x) => x.id === players[1].playerId)!.tribunal).toBe(0);
+    await A(code, host, { type: "toMenu" });
+    lb = (await V(code, host)).leaderboard;
+    expect(lb.find((x) => x.id === target.playerId)!.tribunal).toBe(150);
     expect(lb.find((x) => x.id === players[1].playerId)!.tribunal).toBe(100);
   });
 
@@ -208,5 +212,46 @@ describe("rooms", () => {
     await A(code, players[0], { type: "skip" }); // replaces question
     await A(code, players[0], { type: "toMenu" });
     expect((await V(code, players[0])).phase.kind).toBe("menu");
+  });
+
+  it("review fixes: reclaim, kick, stale actions, groomless quiz, despedida resume", async () => {
+    const { code, players } = await party(5, { mode: "despedida", rounds: 2 });
+    const [host] = players;
+    // reclaim needs explicit confirmation and the old player offline
+    await expect(joinParty(code, { name: "Pepe" })).rejects.toThrow();
+    // kicked players can't come back under the same name
+    await A(code, host, { type: "kick", playerId: players[4].playerId });
+    await expect(joinParty(code, { name: players[4].name })).rejects.toThrow(/sacó/);
+    await A(code, host, { type: "start" });
+    let v = await V(code, host);
+    expect(v.phase.kind).toBe("tribunal");
+    // stale "skip" from an old phase is ignored
+    const oldKey = v.phaseKey;
+    await A(code, host, { type: "closeVoting" });
+    await A(code, host, { type: "next" });
+    const q2 = (await V(code, host)).phase as any;
+    await A(code, host, { type: "skip", at: oldKey });
+    expect(((await V(code, host)).phase as any).question).toBe(q2.question);
+    // late vote for an old round is rejected
+    await expect(A(code, players[2], { type: "vote", target: host.playerId, at: oldKey })).rejects.toThrow(/cambió/);
+    // skip during verdict reveals the verdict instead of killing the game
+    await A(code, players[2], { type: "vote", target: players[3].playerId });
+    await A(code, host, { type: "closeVoting" });
+    await A(code, host, { type: "startVerdict" });
+    await A(code, host, { type: "skip" });
+    expect(((await V(code, host)).phase as any).step).toBe("verdictReveal");
+    await A(code, host, { type: "next" });
+    // quiz without the groom answering: host can move on
+    v = await V(code, host);
+    expect(v.phase.kind).toBe("quiz");
+    expect((v.phase as any).round).toBe(1);
+    await A(code, host, { type: "closeVoting" });
+    expect(((await V(code, host)).phase as any).round).toBe(2);
+    // toMenu then "Modo despedida" resumes instead of restarting
+    await A(code, host, { type: "toMenu" });
+    await A(code, host, { type: "setMode", mode: "despedida" });
+    v = await V(code, host);
+    expect(v.phase.kind).toBe("dilema");
+    expect(v.playlist!.idx).toBe(2);
   });
 });

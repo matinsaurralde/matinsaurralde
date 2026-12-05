@@ -54,6 +54,7 @@ export function useRoom(code: string, session: Session | null, onKicked: () => v
   const offset = useRef(0); // serverNow - clientNow
   const lastVersion = useRef(0);
   const inflight = useRef(false);
+  const phaseKeyRef = useRef<string | null>(null);
 
   const headers = useCallback(
     () => ({ "content-type": "application/json", "x-player": session?.playerId ?? "", "x-token": session?.token ?? "" }),
@@ -63,6 +64,7 @@ export function useRoom(code: string, session: Session | null, onKicked: () => v
   const accept = useCallback((v: View) => {
     offset.current = v.serverNow - Date.now();
     lastVersion.current = v.version;
+    phaseKeyRef.current = v.phaseKey;
     setView(v);
     setOffline(false);
   }, []);
@@ -111,13 +113,15 @@ export function useRoom(code: string, session: Session | null, onKicked: () => v
       if (!session) return false;
       setBusy(true);
       setError(null);
+      // Bind the action to the phase on screen so late retries can't hit the next round.
+      const bound = { ...action, at: action.at ?? phaseKeyRef.current ?? undefined };
       try {
         for (let attempt = 0; ; attempt++) {
           try {
             const v = await fetchJson(`/api/rooms/${code}/action`, {
               method: "POST",
               headers: headers(),
-              body: JSON.stringify({ action }),
+              body: JSON.stringify({ action: bound }),
               timeout: 9000,
             });
             accept(v);

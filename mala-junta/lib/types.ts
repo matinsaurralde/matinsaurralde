@@ -146,11 +146,14 @@ export interface RoomState {
   confessions: Record<string, Confession>;
   revealedConfessions: string[];
   feed: FeedItem[];
+  pendingTribunal?: Record<string, number>; // flushed at block end so points don't reveal votes
+  kickedNames?: string[];
 }
 
 export type Presence = Record<string, number>; // playerId -> lastSeen ms
 
-export type Action =
+export type Action = ActionBody & { at?: string }; // `at`: phase key the client saw
+export type ActionBody =
   | { type: "start" }
   | { type: "setMode"; mode: "libre" | "despedida" }
   | { type: "startGame"; game: SyncGame; rounds?: number }

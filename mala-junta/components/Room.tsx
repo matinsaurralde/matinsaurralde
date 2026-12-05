@@ -37,6 +37,7 @@ function Splash({ text = "Cargando…" }: { text?: string }) {
 function Join({ code, onJoined }: { code: string; onJoined: (s: Session) => void }) {
   const [name, setName] = useState("");
   const [groom, setGroom] = useState(false);
+  const [reclaim, setReclaim] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   return (
@@ -54,21 +55,30 @@ function Join({ code, onJoined }: { code: string; onJoined: (s: Session) => void
           if (!name.trim()) return setErr("Poné un nombre");
           setBusy(true);
           try {
-            const r = await api(`/api/rooms/${code}/join`, { name, wantsGroom: groom });
+            const r = await api(`/api/rooms/${code}/join`, { name, wantsGroom: groom, reclaim });
             onJoined({ playerId: r.playerId, token: r.token });
           } catch (e) {
-            setErr((e as Error).message);
+            const msg = (e as Error).message;
+            if (msg === "RECLAIM") {
+              setReclaim(true);
+              setErr(null);
+            } else setErr(msg);
             setBusy(false);
           }
         }}
       >
-        <input className="input text-2xl" autoFocus maxLength={20} value={name} onChange={(e) => setName(e.target.value)} placeholder="Tu nombre" data-testid="join-name" />
+        <input className="input text-2xl" autoFocus maxLength={20} value={name} onChange={(e) => { setName(e.target.value); setReclaim(false); }} placeholder="Tu nombre" data-testid="join-name" />
         <label className="flex items-center justify-between rounded-2xl border-2 border-smoke px-4 py-4 font-extrabold">
           <span>💍 Soy el novio</span>
           <input type="checkbox" className="h-6 w-6 accent-[#FF5FA2]" checked={groom} onChange={(e) => setGroom(e.target.checked)} />
         </label>
+        {reclaim && (
+          <p className="rounded-2xl bg-dilema/15 p-3 font-bold text-dilema" data-testid="reclaim-msg">
+            Ya hay un “{name}” en la sala, desconectado. Si sos vos (cambiaste de celu), recuperá tu lugar. Si no, elegí otro nombre.
+          </p>
+        )}
         <button className="btn w-full bg-tribunal text-ink" disabled={busy} data-testid="join-btn">
-          {busy ? "Entrando…" : "Mandarme al frente"}
+          {busy ? "Entrando…" : reclaim ? "Soy yo, recuperar mi lugar" : "Mandarme al frente"}
         </button>
         {err && <p className="rounded-2xl bg-tribunal/15 p-3 font-bold text-tribunal" data-testid="join-error">{err}</p>}
       </form>
