@@ -48,13 +48,10 @@ export default function Home() {
         ))}
       </div>
       <h1 className="font-display mt-6 text-[5.2rem] leading-[0.85]">
-        Mala
+        Igna
         <br />
-        <span className="text-tribunal">Junta</span>
+        <span className="text-tribunal">se casa</span>
       </h1>
-      <p className="mt-4 text-lg font-semibold text-bone/70">
-        El juego de la despedida. Cinco juegos, un solo quilombo. Sin cuentas, sin apps: escaneás y jugás.
-      </p>
 
       {last && (
         <button className="btn mt-6 w-full bg-smoke" onClick={() => router.push(`/r/${last}`)}>
@@ -178,7 +175,7 @@ export default function Home() {
             <input type="checkbox" className="h-6 w-6 accent-[#2BFF88]" checked={f.missionsEnabled} onChange={(e) => setF({ ...f, missionsEnabled: e.target.checked })} />
           </label>
           <button className="btn w-full bg-tribunal text-ink" disabled={busy}>
-            {busy ? "Armando la sala…" : "Que arranque el quilombo"}
+            {busy ? "Armando la sala…" : "Arrancar"}
           </button>
         </form>
       )}

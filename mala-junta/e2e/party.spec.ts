@@ -30,7 +30,7 @@ test("11 amigos juegan una despedida completa", async ({ browser }) => {
   await host.page.fill("#groomName", "Juan");
   await host.page.getByRole("button", { name: "Modo libre" }).click();
   await host.page.selectOption("#secs", "60");
-  await host.page.getByRole("button", { name: "Que arranque el quilombo" }).click();
+  await host.page.getByRole("button", { name: "Arrancar" }).click();
   await expect(host.page.getByTestId("lobby-code")).toBeVisible();
   const code = (await host.page.getByTestId("lobby-code").textContent())!.trim();
   expect(code).toMatch(/^[A-Z0-9]{4}$/);

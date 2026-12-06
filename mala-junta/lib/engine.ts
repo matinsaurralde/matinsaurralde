@@ -647,7 +647,7 @@ export function applyAction(s: RoomState, actorId: string, a: Action, presence: 
         s.playlistIdx = -1;
         finishBlock(s, now);
       } else s.phase = { kind: "menu" };
-      pushFeed(s, now, "Que arranque el quilombo");
+      pushFeed(s, now, "Arrancó la despedida");
       return;
     }
     case "setMode": {

@@ -1,4 +1,4 @@
-// Core types for Mala Junta. The whole room lives in one server-side document
+// Core types for the game. The whole room lives in one server-side document
 // (RoomState). Clients never see it directly: they receive a per-player
 // projection built in lib/view.ts.
 

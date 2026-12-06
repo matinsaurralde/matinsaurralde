@@ -44,7 +44,7 @@ function Join({ code, onJoined }: { code: string; onJoined: (s: Session) => void
     <main className="grain mx-auto flex min-h-dvh max-w-md flex-col px-5 pb-10 pt-12">
       <Kicker color="#FF3B30">Sala {code}</Kicker>
       <h1 className="font-display mt-3 text-7xl leading-[0.85]">
-        Mala <span className="text-tribunal">Junta</span>
+        Igna <span className="text-tribunal">se casa</span>
       </h1>
       <p className="mt-4 text-lg font-semibold text-bone/70">Poné tu nombre o apodo y adentro. Sin cuentas, sin vueltas.</p>
       <form
@@ -231,7 +231,7 @@ function Lobby({ view, send, busy }: { view: View; send: (a: Action) => Promise<
             className="mt-2 rounded-full bg-smoke px-3 py-2 text-sm font-black"
             onClick={async () => {
               try {
-                if (navigator.share) await navigator.share({ title: "Mala Junta", text: `Entrá a la despedida: ${view.code}`, url });
+                if (navigator.share) await navigator.share({ title: "Igna se casa", text: `Entrá a la despedida: ${view.code}`, url });
                 else {
                   await navigator.clipboard.writeText(url);
                   setCopied(true);
@@ -264,7 +264,7 @@ function Lobby({ view, send, busy }: { view: View; send: (a: Action) => Promise<
       {!groom && <p className="mt-4 rounded-2xl bg-quiz/15 p-3 font-bold text-quiz">Falta marcar al novio. Que entre con “Soy el novio” o el anfitrión lo marca en el menú.</p>}
       {view.me?.isHost ? (
         <button className="btn mt-8 w-full bg-tribunal text-2xl text-ink" disabled={busy || view.players.length < 2} onClick={() => send({ type: "start" })} data-testid="start">
-          Que arranque el quilombo
+          Arrancar
         </button>
       ) : (
         <p className="mt-8 text-center text-lg font-bold text-bone/60">Esperando que el anfitrión arranque…</p>
@@ -404,9 +404,9 @@ function End({ view }: { view: View }) {
     const display = getComputedStyle(document.documentElement).getPropertyValue("--font-display") || "Impact";
     g.fillStyle = "#F4EFE6";
     g.font = `150px ${display}, Impact, sans-serif`;
-    g.fillText("MALA", 80, 290);
+    g.fillText("IGNA", 80, 290);
     g.fillStyle = "#FF3B30";
-    g.fillText("JUNTA", 80, 440);
+    g.fillText("SE CASA", 80, 440);
     g.fillStyle = "#F4EFE6";
     g.font = "bold 44px system-ui, sans-serif";
     g.fillText(view.settings.partyName.slice(0, 36), 80, 520);
@@ -438,7 +438,7 @@ function End({ view }: { view: View }) {
     g.font = "bold 30px system-ui, sans-serif";
     g.fillText("Lo que pasó en Carlos Paz, queda en Carlos Paz.", 80, H - 90);
     const a = document.createElement("a");
-    a.download = `mala-junta-${view.code}.png`;
+    a.download = `igna-se-casa-${view.code}.png`;
     a.href = c.toDataURL("image/png");
     a.click();
   }
