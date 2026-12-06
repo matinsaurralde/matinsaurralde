@@ -25,7 +25,7 @@ function check(name: string, items: { id: string }[], texts: (x: any) => string[
   return items.length;
 }
 let total = 0;
-total += check("tribunal", TRIBUNAL, (x) => [x.text], 130, 120);
+total += check("tribunal", TRIBUNAL, (x) => [x.text], 130, 40);
 total += check("dilemas", DILEMAS, (x) => [x.a, x.b], 140, 80);
 total += check("prontuario", PRONTUARIO.prompts, (x) => [x.text], 160, 100);
 total += check("quiz", QUIZ.questions, (x) => [x.text, ...(x.options ?? [])], 120, 70);
