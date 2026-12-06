@@ -85,10 +85,29 @@ class PgStore implements Store {
   constructor(private pool: Pool) {}
 
   private init() {
-    // Schema is idempotent; run once per cold start. RLS is enabled with no
-    // policies, so the public anon key (if any) cannot read rooms directly:
-    // only this server (table owner) can.
-    this.ready ??= this.pool.query(SCHEMA_SQL).then(() => undefined).catch((e) => {
+    // Create the schema only if it's missing, serialized with an advisory
+    // lock. Running DDL on every cold start takes AccessExclusive locks and
+    // deadlocks with live traffic when several instances boot at once.
+    // RLS is enabled with no policies, so public Supabase keys can't read
+    // rooms: only this server, as table owner, can.
+    this.ready ??= (async () => {
+      const r = await this.pool.query(
+        "select to_regclass('mj_rooms') is not null and to_regclass('mj_presence') is not null as ok",
+      );
+      if (r.rows[0]?.ok) return;
+      const c = await this.pool.connect();
+      try {
+        await c.query("begin");
+        await c.query("select pg_advisory_xact_lock(424242)");
+        await c.query(SCHEMA_SQL);
+        await c.query("commit");
+      } catch (e) {
+        await c.query("rollback").catch(() => {});
+        throw e;
+      } finally {
+        c.release();
+      }
+    })().catch((e) => {
       this.ready = null;
       throw e;
     });
@@ -108,6 +127,21 @@ class PgStore implements Store {
     return r.rows[0]?.state ?? null;
   }
   async update<R>(code: string, fn: (d: RoomState) => R | Promise<R>) {
+    // Retry transient lock conflicts instead of surfacing a 500.
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return await this.updateOnce(code, fn);
+      } catch (e) {
+        const pgCode = (e as { code?: string }).code;
+        if ((pgCode === "40P01" || pgCode === "40001") && attempt < 3) {
+          await new Promise((r) => setTimeout(r, 40 + Math.random() * 120));
+          continue;
+        }
+        throw e;
+      }
+    }
+  }
+  private async updateOnce<R>(code: string, fn: (d: RoomState) => R | Promise<R>) {
     await this.init();
     const client: PoolClient = await this.pool.connect();
     try {

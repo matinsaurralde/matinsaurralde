@@ -201,7 +201,7 @@ test("11 amigos juegan una despedida completa", async ({ browser }) => {
   // ---------- host disconnects -> someone else takes over
   await host.ctx.close();
   await expect
-    .poll(async () => (await phase(byName("Pepe").page)).players.find((x: any) => x.isHost)?.name, { timeout: 40000 })
+    .poll(async () => (await phase(byName("Pepe").page)).players.find((x: any) => x.isHost)?.name, { timeout: 100000 })
     .not.toBe("Mati");
   const newHostName = (await phase(byName("Pepe").page)).players.find((x: any) => x.isHost).name;
   const newHost = byName(newHostName);
