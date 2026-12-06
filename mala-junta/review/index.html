@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contenido Igna se casa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE party game backstage: a deck of cards laid out on the table for editing
+   IDEA the printer's proof sheet of the game's cards, one deck per game, each card markable
+   PICTURE the five decks as coloured card stacks with their counts, then the cards themselves
+   COLOUR night ink ground, bone text, one accent per game (red, yellow, pink, violet, green)
+   TYPE Anton display + Inter text
+   LAYOUT decks row on top, sticky game switcher, card grid below; phone: one column */
+:root{color-scheme:dark;--bg:#0b0b0d;--card:#16161a;--line:#2a2a31;--ink:#f4efe6;--mute:#a6a29b;--acc:#ff3b30}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num,.deckname{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02}
+.band{padding:clamp(24px,4vw,48px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(40px,7vw,72px);margin:0}
+h1 span{color:var(--acc)}
+.lede{color:var(--mute);max-width:62ch;margin:12px 0 0;font-size:17px}
+.decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:28px}
+.deck{border:0;text-align:left;color:#0b0b0d;border-radius:18px;padding:16px 16px 18px;cursor:pointer;position:relative;font:inherit;box-shadow:6px 6px 0 -2px color-mix(in srgb,var(--c) 45%,#000),12px 12px 0 -4px color-mix(in srgb,var(--c) 25%,#000)}
+.deck:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.deck .num{font-size:52px}
+.deckname{font-size:22px;margin-top:2px}
+.deck p{margin:8px 0 0;font-size:14px;font-weight:600;line-height:1.4}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px max(4vw,16px)}
+.tab{flex:none;border:2px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:9px 16px;font:800 15px Inter,sans-serif;cursor:pointer;min-height:44px}
+.tab[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#0b0b0d}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:760px){.head{grid-template-columns:1fr}}
+h2{font-size:clamp(34px,5vw,52px);margin:0;color:var(--c)}
+.how{margin:10px 0 0;color:var(--ink)}
+.how li{margin:4px 0}
+.ui{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.ui h3{margin:0 0 6px;font-size:15px}
+.ui ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.ui li{margin:3px 0}
+.ui b{color:var(--ink);font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px;align-items:center}
+.tools input{flex:1 1 220px;font:16px Inter,sans-serif;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+.tools input:focus{outline:none;border-color:var(--c)}
+.chip{border:2px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:8px 13px;font:600 14px Inter,sans-serif;cursor:pointer;min-height:40px}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.count{color:var(--mute);font-size:14px;margin-left:auto}
+.group{font:800 13px Inter,sans-serif;color:var(--c);margin:26px 0 10px;letter-spacing:.02em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px}
+.it{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.it.yes{border-color:#2bff88}
+.it.no{border-color:#ff3b30;opacity:.78}
+.it.no .tx{text-decoration:line-through;text-decoration-color:#ff3b30}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mute);align-items:center}
+.meta .id{font-weight:800;color:var(--ink)}
+.lv{border-radius:6px;padding:1px 7px;font-weight:800;color:#0b0b0d}
+.lv1{background:#9fe6b8}.lv2{background:#ffd60a}.lv3{background:#ff5f57}
+.tx{margin:0;font-size:17px;font-weight:600;white-space:pre-line}
+.tx mark{background:none;color:var(--c);font-weight:800}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts span{border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:14px;color:var(--mute)}
+.acts{display:flex;gap:6px;margin-top:auto}
+.acts button{flex:1;min-height:44px;border-radius:10px;border:2px solid var(--line);background:none;color:var(--ink);font:800 14px Inter,sans-serif;cursor:pointer}
+.acts .y[aria-pressed=true]{background:#2bff88;border-color:#2bff88;color:#0b0b0d}
+.acts .n[aria-pressed=true]{background:#ff3b30;border-color:#ff3b30;color:#0b0b0d}
+.acts .e[aria-pressed=true]{border-color:var(--ink)}
+.it textarea{font:15px Inter,sans-serif;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:8px 10px;min-height:64px;resize:vertical;width:100%}
+.add{margin-top:28px;background:var(--card);border:2px dashed var(--line);border-radius:16px;padding:16px}
+.add h3{margin:0 0 8px}
+.add textarea{width:100%;min-height:90px;font:16px Inter,sans-serif;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:10px}
+.dock{position:sticky;bottom:0;z-index:6;background:#f4efe6;color:#0b0b0d}
+.dock .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px max(4vw,16px)}
+.dock b{font-size:16px}
+.dock span{font-size:14px}
+.dock button{margin-left:auto;min-height:44px;border-radius:12px;border:0;background:#0b0b0d;color:#f4efe6;font:800 15px Inter,sans-serif;padding:0 18px;cursor:pointer}
+.dock .ghost{margin-left:0;background:none;color:#0b0b0d;border:2px solid #0b0b0d}
+#out{display:none;width:100%;min-height:160px;font:14px ui-monospace,monospace;border-radius:12px;border:2px solid #0b0b0d;padding:10px}
+.empty{color:var(--mute);padding:30px 0}
+@media(prefers-reduced-motion:no-preference){.deck{transition:transform .15s}.deck:hover{transform:translate(-2px,-2px)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Igna <span>se casa</span>: todo el contenido</h1>
+  <p class="lede">Cada carta del juego, separada por juego. Marcá <b>Va</b> o <b>No va</b>, escribí cómo la cambiarías o sumá cartas nuevas. Al final tocá <b>Copiar cambios</b> y pegámelo en el chat: lo aplico tal cual.</p>
+  <div class="decks" id="decks"></div>
+</div></header>
+<nav class="nav" aria-label="Juegos"><div class="wrap" id="tabs"></div></nav>
+<main class="band"><div class="wrap" id="main"><p class="empty">Cargando cartas…</p></div></main>
+<div class="dock"><div class="wrap">
+  <b id="tally">Sin cambios todavía</b>
+  <span id="hint">Tus marcas quedan guardadas en este navegador.</span>
+  <button class="ghost" id="clear" type="button">Borrar marcas</button>
+  <button id="copy" type="button">Copiar cambios</button>
+  <textarea id="out" readonly aria-label="Cambios para pegar en el chat"></textarea>
+</div></div>
+<script>
+{
+const GAMES = [
+  {k:"tribunal", name:"El Tribunal de Amigos", c:"#ff3b30",
+   blurb:"Preguntas tipo “¿quién del grupo…?”. Todos votan en secreto a un amigo.",
+   how:["Aparece una pregunta en todos los celus y cada uno vota a otro de la junta (no a sí mismo).","Nadie ve votos ni resultados parciales. Cierra cuando votan todos o se acaba el tiempo.","Se revela el más votado con animación: “El tribunal ha hablado”. Si hay empate, declaran todos los empatados.","Opcional: el grupo vota el veredicto (Culpable / Inocente / Que no declare sin abogado).","Puntos: +100 a los que votaron al acusado (se suman al final del juego para no delatar votos). +150 al acusado si sale inocente."],
+   ui:["Votá sin códigos. Nadie ve tu voto.","El tribunal ha hablado","Presentá tu defensa. No te hagás el boludo. (al acusado)","Empate. Que declaren los dos.","Nadie votó. Sos inimputable.","Vos no votás. Rezá. (al acusado, en el veredicto)","Veredicto: CULPABLE · INOCENTE · NO DECLARA SIN ABOGADO","Buena defensa: +150 para el acusado."]},
+  {k:"dilema", name:"Elegí tu Desgracia", c:"#ffd60a",
+   blurb:"“¿Qué preferirías?”: dos opciones horribles sobre el casamiento, la novia y los suegros.",
+   how:["Se muestran dos opciones, A y B. Votan todos, incluido el novio.","Al cerrar se revela qué eligió el novio y cómo votó el grupo.","Puntos: +100 a cada amigo que eligió lo mismo que el novio.","Después: “¿por qué eligieron eso?” y se discute."],
+   ui:["¿Qué preferirías?","Sos el novio: tu voto es el que importa.","Votá vos. Si coincidís con Igna, sumás.","Igna ya eligió 🤐 / Igna todavía está pensando","Se pudrió todo (al revelar)","Pensaron como el novio (+100)","Nadie. Lo conocen cero.","El novio no votó. Se hizo el boludo.","Ahora: ¿por qué eligieron eso? 🎤"]},
+  {k:"quiz", name:"El Último Día de Libertad", c:"#ff5fa2",
+   blurb:"Quiz sobre la historia real de Igna y Cruz, en orden cronológico por capítulos.",
+   how:["El novio responde la verdad en secreto; los demás adivinan.","Preguntas de texto libre o de opciones.","Se revela la respuesta del novio y todas las de los amigos; el novio marca cuáles están bien o “casi”.","Puntos: +200 por respuesta aprobada.","El novio puede saltear las que no aplican. Si no responde, el anfitrión pasa a la siguiente."],
+   ui:["Respondé la verdad. Nadie la ve hasta el final. (al novio)","Adiviná qué va a responder Igna.","No aplica / saltear","Igna está corrigiendo. Tocá lo que esté bien o “casi”.","Confirmar correcciones","Igna: contá la historia completa 🎤"]},
+  {k:"prontuario", name:"El Prontuario", c:"#a66bff",
+   blurb:"Confesiones anónimas. Esto es el motor de inspiración: disparadores por categoría y frases para arrancar.",
+   how:["Cada uno escribe 1 a 5 anécdotas reales suyas (puede editarlas o borrarlas antes de que arranque).","Mientras escribe ve disparadores al azar, puede filtrar por categoría o saltear categorías que no quiere.","Se revelan de a una, sin autor. Todos votan quién la escribió; el autor ve la misma pantalla y vota cualquiera para disimular.","Puntos: +150 por adivinar; el autor suma +50 por cada uno que engañó (máx. 300)."],
+   ui:["Confesá.","Escribí una anécdota real tuya: papelón, cita desastrosa, noche que se fue de mambo. Es anónima.","Inspiración (solo la ves vos) · Otra 🎲","Esta categoría no, gracias","Arrancame (pone una frase de inicio)","Mandar al prontuario","Es la tuya. Votá a cualquiera para disimular. Nadie vio nada.","¿Quién se mandó esta?","Confesá (al revelar el autor) · Que cuente la historia completa 🎤","Nadie lo descubrió. Prontuario limpio… por ahora."]},
+  {k:"misiones", name:"Misiones Secretas", c:"#2bff88",
+   blurb:"Misiones sociales reales para la noche en Carlos Paz. Corren en paralelo toda la noche.",
+   how:["Cada uno tiene 3 misiones privadas; al cumplir una aparece otra. 3 cambios por persona.","Otro amigo confirma (“Doy fe”) o rechaza (“Ni en pedo”). Si nadie la rechaza en 15 min, se aprueba sola.","Puntos: Fácil 100 · Intermedia 250 · Difícil 500 · Legendaria 1000. Las de dúo dan la mitad al compañero.","En el ranking general las misiones valen 50%.","Modo boliche: letra gigante, fondo negro, un botón “Cumplida”."],
+   ui:["Misión cumplida","¡La hice! · Volver","Doy fe ✓ · Ni en pedo","Un amigo la confirma. Si nadie la rechaza en 15 min, se aprueba sola.","Reglas de la casa: todo con buena onda. Nadie está obligado a nada, un “no” es un “no”, no se toman fotos de desconocidos y nunca se comparten datos de nadie.","Te comiste todas las misiones. Sos una leyenda."]},
+  {k:"novio", name:"Misiones del novio", c:"#64ffda",
+   blurb:"Pool aparte solo para Igna: consejos de casados, brindis, bendiciones. Nada de chamuyo.",
+   how:["Funcionan igual que las misiones secretas, pero solo le tocan al novio.","Ninguna implica chamuyar ni pedir datos a nadie."],
+   ui:["Mismos textos que Misiones Secretas."]},
+  {k:"general", name:"Textos generales", c:"#f4efe6", ui_only:true,
+   blurb:"Lo que se ve fuera de los juegos: inicio, sala, menú, ranking y premios.",
+   how:["Modo despedida: la app arma la secuencia Tribunal → Quiz → Desgracia → Tribunal → Prontuario → Quiz → Desgracia → Tribunal → Quiz.","Modo libre: el anfitrión elige cada juego.","Premios del final: El más acusado · El abogado del diablo · El que más conoce al novio · El rey del chamuyo · El del prontuario más turbio · El detective de la noche · El que vino a hacer puntos · El alma de la despedida."],
+   ui:["Inicio: Igna se casa · Entrar / Crear sala · Mandarme al frente","Crear sala: Tu nombre · El novio · La novia (Cruz) · Intensidad: Tranqui / Picante / Sin filtro · Modo despedida / Modo libre · Arrancar","Pie: Esto queda entre nosotros. 18+ · Tomá con moderación · Respetá a todos.","Entrar: Poné tu nombre o apodo y adentro. Sin cuentas, sin vueltas. · 💍 Soy el novio","Mismo nombre: Ya hay un “X” en la sala, desconectado. Si sos vos, recuperá tu lugar. · Soy yo, recuperar mi lugar","Sala: Escaneá y entrá · La junta · Esperando que el anfitrión arranque…","Menú (no anfitrión): Ahora elige el anfitrión · Mientras tanto, mirá tus misiones secretas 👀","Menú (anfitrión): ¿A qué jugamos? · 🎬 Modo despedida · Terminar y ver premios","Pausa. Andá a buscar hielo.","Error: Se pudrió todo en el servidor. Probá de nuevo. · Sin señal. Probá de nuevo en un toque.","Final: Fin de la despedida · Premios de la noche · Descargar recap 📸 · Lo que pasó en Carlos Paz, queda en Carlos Paz."]}
+];
+const LV = {1:"Tranqui",2:"Picante",3:"Sin filtro"};
+let ITEMS = [];
+let cur = "tribunal", q = "", lvl = 0;
+let marks = {}, adds = {};
+try { marks = JSON.parse(localStorage.getItem("igna-marks")||"{}"); adds = JSON.parse(localStorage.getItem("igna-adds")||"{}"); } catch(e) {}
+const save = () => { try { localStorage.setItem("igna-marks", JSON.stringify(marks)); localStorage.setItem("igna-adds", JSON.stringify(adds)); } catch(e) {} };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fill = s => esc(s).replace(/\{novio\}/g,"<mark>Igna</mark>").replace(/\{novia\}/g,"<mark>Cruz</mark>");
+const plain = s => s.replace(/\{novio\}/g,"Igna").replace(/\{novia\}/g,"Cruz");
+const key = it => it.g + ":" + it.id;
+const gameOf = k => GAMES.find(g => g.k === k);
+
+function decks(){
+  document.getElementById("decks").innerHTML = GAMES.filter(g=>!g.ui_only).map(g => {
+    const n = ITEMS.filter(i => i.g === g.k).length;
+    return `<button class="deck" style="--c:${g.c};background:${g.c}" data-k="${g.k}"><div class="num">${n}</div><div class="deckname">${esc(g.name)}</div><p>${esc(g.blurb)}</p></button>`;
+  }).join("");
+}
+function tabs(){
+  document.getElementById("tabs").innerHTML = GAMES.map(g => {
+    const n = ITEMS.filter(i => i.g === g.k).length;
+    return `<button class="tab" style="--c:${g.c}" data-k="${g.k}" aria-pressed="${g.k===cur}">${esc(g.name)}${n?` · ${n}`:""}</button>`;
+  }).join("");
+}
+function card(it){
+  const m = marks[key(it)] || {};
+  const tags = (it.tags||[]).map(t=>`<span>· ${esc(t)}</span>`).join("");
+  const opts = it.options ? `<div class="opts">${it.options.map(o=>`<span>${fill(o)}</span>`).join("")}</div>` : "";
+  return `<article class="it ${m.v==="y"?"yes":m.v==="n"?"no":""}" data-key="${esc(key(it))}">
+    <div class="meta"><span class="id">${esc(it.id)}</span><span class="lv lv${it.level}">${LV[it.level]}</span>${tags}</div>
+    <p class="tx">${fill(it.text)}</p>${opts}
+    <div class="acts"><button class="y" aria-pressed="${m.v==="y"}">Va</button><button class="n" aria-pressed="${m.v==="n"}">No va</button><button class="e" aria-pressed="${!!m.note||!!m.open}">Cambiar</button></div>
+    ${m.open||m.note?`<textarea aria-label="Cómo la cambiarías" placeholder="Cómo la cambiarías">${esc(m.note||"")}</textarea>`:""}
+  </article>`;
+}
+function render(){
+  tabs();
+  const g = gameOf(cur);
+  document.documentElement.style.setProperty("--c", g.c);
+  let list = ITEMS.filter(i => i.g === cur);
+  const total = list.length;
+  if (lvl) list = list.filter(i => i.level === lvl);
+  if (q) { const s = q.toLowerCase(); list = list.filter(i => plain(i.text).toLowerCase().includes(s) || i.id.includes(s) || (i.group||"").toLowerCase().includes(s)); }
+  const groups = [];
+  for (const it of list) { const k = it.group || ""; let gr = groups.find(x => x.k === k); if (!gr) groups.push(gr = {k, items: []}); gr.items.push(it); }
+  const head = `<div class="head" style="--c:${g.c}"><div><h2>${esc(g.name)}</h2><ul class="how">${g.how.map(h=>`<li>${esc(h)}</li>`).join("")}</ul></div>
+    <div class="ui"><h3>Textos que aparecen en pantalla</h3><ul>${g.ui.map(u=>`<li><b>${esc(u)}</b></li>`).join("")}</ul></div></div>`;
+  const tools = total ? `<div class="tools"><input id="q" type="search" placeholder="Buscar en ${esc(g.name)}" value="${esc(q)}" aria-label="Buscar">
+    ${[0,1,2,3].map(l=>`<button class="chip" data-l="${l}" aria-pressed="${lvl===l}">${l?LV[l]:"Todas"}</button>`).join("")}
+    <span class="count">${list.length} de ${total}</span></div>` : "";
+  const body = groups.length ? groups.map(gr => `${gr.k?`<div class="group">${esc(gr.k)} · ${gr.items.length}</div>`:""}<div class="grid">${gr.items.map(card).join("")}</div>`).join("")
+    : (total ? `<p class="empty">Nada con ese filtro.</p>` : "");
+  const add = `<div class="add"><h3>¿Querés sumar algo a ${esc(g.name)}?</h3><textarea id="addbox" placeholder="Una por línea">${esc(adds[cur]||"")}</textarea></div>`;
+  const main = document.getElementById("main");
+  main.style.setProperty("--c", g.c);
+  main.innerHTML = head + tools + body + add;
+  tally();
+}
+function tally(){
+  const v = Object.values(marks);
+  const y = v.filter(m=>m.v==="y").length, n = v.filter(m=>m.v==="n").length, e = v.filter(m=>m.note).length;
+  const a = Object.values(adds).reduce((s,t)=>s+(t||"").split("\n").filter(x=>x.trim()).length,0);
+  document.getElementById("tally").textContent = (y+n+e+a) ? `${n} no van · ${e} para cambiar · ${a} nuevas · ${y} aprobadas` : "Sin cambios todavía";
+}
+function exportText(){
+  const out = [];
+  for (const g of GAMES) {
+    const rows = [];
+    for (const it of ITEMS.filter(i => i.g === g.k)) {
+      const m = marks[key(it)]; if (!m || (!m.v && !m.note)) continue;
+      if (m.v === "y" && !m.note) continue;
+      const t = plain(it.text).replace(/\n/g," / ");
+      rows.push(`- ${it.id} ${m.v==="n"?"SACAR":"CAMBIAR"}: "${t}"${m.note?`\n  → ${m.note.trim()}`:""}`);
+    }
+    const nu = (adds[g.k]||"").split("\n").map(x=>x.trim()).filter(Boolean);
+    for (const x of nu) rows.push(`- NUEVA: ${x}`);
+    if (rows.length) out.push(`## ${g.name}\n${rows.join("\n")}`);
+  }
+  const ok = Object.values(marks).filter(m=>m.v==="y").length;
+  return out.length ? `Cambios al contenido de Igna se casa:\n\n${out.join("\n\n")}${ok?`\n\n(${ok} cartas marcadas como “Va”, sin cambios.)`:""}` : "";
+}
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  if (b.dataset.k) { cur = b.dataset.k; q = ""; lvl = 0; render(); document.getElementById("main").scrollIntoView({block:"start"}); return; }
+  if (b.dataset.l !== undefined) { lvl = +b.dataset.l; render(); return; }
+  const art = b.closest(".it");
+  if (art) {
+    const k = art.dataset.key, m = marks[k] || (marks[k] = {});
+    if (b.classList.contains("y")) m.v = m.v === "y" ? null : "y";
+    if (b.classList.contains("n")) m.v = m.v === "n" ? null : "n";
+    if (b.classList.contains("e")) { m.open = !(m.open || m.note); if (!m.open) m.note = ""; }
+    save(); const y = window.scrollY; render(); window.scrollTo(0, y);
+    if (m.open) art && document.querySelector(`[data-key="${CSS.escape(k)}"] textarea`)?.focus();
+    return;
+  }
+  if (b.id === "copy") {
+    const t = exportText(), out = document.getElementById("out");
+    if (!t) { document.getElementById("hint").textContent = "Todavía no marcaste nada para cambiar."; return; }
+    out.value = t; out.style.display = "block"; out.select();
+    navigator.clipboard?.writeText(t).then(() => { document.getElementById("hint").textContent = "Copiado. Pegámelo en el chat."; }, () => { document.getElementById("hint").textContent = "Seleccioná el texto de abajo y copialo."; });
+  }
+  if (b.id === "clear") { marks = {}; adds = {}; save(); document.getElementById("out").style.display = "none"; render(); }
+});
+document.addEventListener("input", ev => {
+  const el = ev.target;
+  if (el.id === "q") { q = el.value; const pos = el.selectionStart; render(); const n = document.getElementById("q"); n.focus(); n.setSelectionRange(pos,pos); return; }
+  if (el.id === "addbox") { adds[cur] = el.value; save(); tally(); return; }
+  const art = el.closest(".it");
+  if (art && el.tagName === "TEXTAREA") { const m = marks[art.dataset.key] || (marks[art.dataset.key] = {}); m.note = el.value; m.open = true; save(); tally(); }
+});
+fetch("content.json").then(r => r.json()).then(d => { ITEMS = d; decks(); render(); })
+  .catch(() => { document.getElementById("main").innerHTML = '<p class="empty">No pude cargar las cartas. Recargá la página.</p>'; });
+}
+</script>
+</body>
+</html>
