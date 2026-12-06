@@ -259,7 +259,7 @@
   },
   {
     "id": "t110",
-    "text": "¿Quién quebró más veces por tomar de más?",
+    "text": "¿Quién quebró más veces por tomar alcohol?",
     "level": 3,
     "tag": "noche"
   },
@@ -301,7 +301,7 @@
   },
   {
     "id": "t132",
-    "text": "¿Por culpa de quién se va a terminar enterando {novia} de algo de esta noche?",
+    "text": "¿Quién le va a contar algo de esta noche a su pareja y por culpa de él se entera {novia}?",
     "level": 2,
     "tag": "casamiento"
   },

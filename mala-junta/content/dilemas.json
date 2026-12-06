@@ -1,11 +1,5 @@
 [
   {
-    "id": "d001",
-    "a": "Que tu suegra escuche todos los audios que mandaste al grupo durante esta despedida.",
-    "b": "Que tu suegro lea todas las conversaciones que tuviste antes de conocer a {novia}.",
-    "level": 2
-  },
-  {
     "id": "d002",
     "a": "Irte dos semanas de vacaciones solo con tus suegros.",
     "b": "Llevar a diez amigos de esta despedida a la luna de miel.",
@@ -18,33 +12,9 @@
     "level": 1
   },
   {
-    "id": "d004",
-    "a": "Que en el discurso del casamiento cuenten tu peor anécdota, una sola, con lujo de detalles.",
-    "b": "Que tus amigos tengan micrófono libre durante toda la fiesta.",
-    "level": 2
-  },
-  {
-    "id": "d005",
-    "a": "Explicarle a tu suegra todos los memes del grupo de WhatsApp.",
-    "b": "Explicarle a tu suegro en qué se gastó cada peso de esta despedida.",
-    "level": 2
-  },
-  {
-    "id": "d006",
-    "a": "Compartir habitación con tu cuñado toda la luna de miel.",
-    "b": "Que tu suegra organice todas tus vacaciones por el resto de tu vida.",
-    "level": 1
-  },
-  {
     "id": "d007",
     "a": "Que tus amigos elijan el nombre de tu primer hijo.",
     "b": "Que tus suegros elijan dónde vas a vivir durante diez años.",
-    "level": 1
-  },
-  {
-    "id": "d008",
-    "a": "Hacer el asado todos los domingos para la familia de {novia} durante un año.",
-    "b": "Que tu suegro haga el asado todos los domingos y tengas que decir que está espectacular.",
     "level": 1
   },
   {
@@ -52,42 +22,6 @@
     "a": "Pasar la noche de bodas en un hotel con paredes de papel y tus suegros en el cuarto de al lado.",
     "b": "Pasarla en el mismo hotel, con tus amigos en el cuarto de al lado.",
     "level": 3
-  },
-  {
-    "id": "d010",
-    "a": "Que el DJ del casamiento pase solamente cuarteto.",
-    "b": "Que pase solamente la playlist que armó tu suegra.",
-    "level": 1
-  },
-  {
-    "id": "d011",
-    "a": "Que {novia} vea todas las fotos de esta despedida, sin contexto.",
-    "b": "Que tus amigos le cuenten la despedida con contexto, a su manera.",
-    "level": 2
-  },
-  {
-    "id": "d012",
-    "a": "Que el grupo de WhatsApp de tu familia y el de la familia de {novia} se fusionen para siempre.",
-    "b": "Que tu suegra entre al grupo de tus amigos.",
-    "level": 1
-  },
-  {
-    "id": "d013",
-    "a": "Que tu suegra te mande audios de cinco minutos todos los días.",
-    "b": "Que tu suegro te llame por teléfono todos los días a las 7 de la mañana.",
-    "level": 1
-  },
-  {
-    "id": "d014",
-    "a": "Que tus suegros vean tu historial de compras de Mercado Libre.",
-    "b": "Que vean tu historial de Google de los últimos cinco años.",
-    "level": 2
-  },
-  {
-    "id": "d015",
-    "a": "Que el único fernet del casamiento lo prepare tu suegro, a ojo.",
-    "b": "Que el fernet esté prohibido en tu casamiento.",
-    "level": 1
   },
   {
     "id": "d016",
@@ -114,18 +48,6 @@
     "level": 1
   },
   {
-    "id": "d020",
-    "a": "Que {novia} lea en voz alta en la fiesta el primer mensaje que le mandaste.",
-    "b": "Que tus amigos lean en voz alta el primer mensaje que mandaste al grupo hablando de ella.",
-    "level": 2
-  },
-  {
-    "id": "d021",
-    "a": "Que tus amigos estén a cargo de la música del casamiento.",
-    "b": "Que tus amigos estén a cargo de la barra.",
-    "level": 1
-  },
-  {
     "id": "d022",
     "a": "Que tus suegros te crucen saliendo de un telo con {novia}.",
     "b": "Que te crucen comprando forros en el chino de la esquina.",
@@ -136,24 +58,6 @@
     "a": "Mudarte seis meses a la casa de tus suegros.",
     "b": "Que tus suegros se muden tres meses a tu casa.",
     "level": 1
-  },
-  {
-    "id": "d024",
-    "a": "Que tu suegro te pida plata prestada todos los meses.",
-    "b": "Tener que pedirle plata prestada a él todos los meses.",
-    "level": 2
-  },
-  {
-    "id": "d025",
-    "a": "Que tu cuñado sea tu jefe.",
-    "b": "Que tu suegro sea tu socio en un emprendimiento.",
-    "level": 1
-  },
-  {
-    "id": "d026",
-    "a": "Dormir la noche de bodas en la casa de tus suegros.",
-    "b": "Dormirla en el mismo cuarto de hotel que tus amigos \"porque no les alcanzó la plata\".",
-    "level": 2
   },
   {
     "id": "d027",
@@ -279,18 +183,6 @@
     "id": "d047",
     "a": "Que tu primer hijo salga hincha del cuadro de tu suegro.",
     "b": "Que tu suegro tenga voto en todas las decisiones de la casa.",
-    "level": 1
-  },
-  {
-    "id": "d048",
-    "a": "Que tus amigos manejen tus redes sociales durante la luna de miel.",
-    "b": "Que tu suegra suba una foto tuya por día durante la luna de miel.",
-    "level": 2
-  },
-  {
-    "id": "d049",
-    "a": "Organizar vos solo el casamiento entero.",
-    "b": "Que lo organice tu suegra sin escucharte ni una vez.",
     "level": 1
   },
   {
@@ -534,9 +426,153 @@
     "level": 1
   },
   {
-    "id": "d090",
-    "a": "Que los amigos de {novia} te vean bailando en el boliche esta noche.",
-    "b": "Que tu suegra te vea en las stories de esta noche.",
+    "id": "d091",
+    "a": "Que en el casamiento proyecten tu historial de búsquedas de Google del último año.",
+    "b": "Que proyecten tu carpeta de fotos ocultas.",
+    "level": 3
+  },
+  {
+    "id": "d092",
+    "a": "Que tu suegro te vea en bolas por accidente.",
+    "b": "Verlo vos a él en bolas por accidente.",
+    "level": 3
+  },
+  {
+    "id": "d093",
+    "a": "Pasar la noche de bodas con tu suegra en el cuarto de al lado y paredes de durlock.",
+    "b": "Pasarla con esta junta en el cuarto de al lado, despiertos y con un vaso contra la pared.",
+    "level": 3
+  },
+  {
+    "id": "d094",
+    "a": "Dar el discurso del casamiento en pedo.",
+    "b": "Que lo dé el amigo más en pedo de la fiesta, sin haberlo leído antes.",
     "level": 2
+  },
+  {
+    "id": "d095",
+    "a": "Que tu suegra te pregunte cuándo viene el nieto en cada almuerzo de domingo.",
+    "b": "Que te lo pregunte una sola vez: en el casamiento, por el micrófono.",
+    "level": 2
+  },
+  {
+    "id": "d096",
+    "a": "Que tu cuñado se mude con ustedes “un par de semanas” que terminan siendo un año.",
+    "b": "Que tu suegra tenga llave de tu casa y la use sin avisar.",
+    "level": 1
+  },
+  {
+    "id": "d097",
+    "a": "Que el video del casamiento lo edite el más en pedo de la fiesta.",
+    "b": "Que lo edite tu suegra, con transiciones de estrellitas y música de Arjona.",
+    "level": 1
+  },
+  {
+    "id": "d098",
+    "a": "Que se filtre un audio tuyo de esta noche en el grupo de la familia de {novia}.",
+    "b": "Que se filtre en el grupo de la familia un audio de tu suegro hablando de vos.",
+    "level": 2
+  },
+  {
+    "id": "d099",
+    "a": "Pasar la noche de bodas en un telo de ruta con espejo en el techo.",
+    "b": "Pasarla en lo de tu abuela, en una cama de una plaza.",
+    "level": 3
+  },
+  {
+    "id": "d100",
+    "a": "Que tu suegro sea tu personal trainer durante un año.",
+    "b": "Que tu suegra sea tu nutricionista durante un año.",
+    "level": 1
+  },
+  {
+    "id": "d101",
+    "a": "Tatuarte el nombre de {novia} en un cachete del culo.",
+    "b": "Tatuarte el nombre de tu suegra en el brazo, chiquito pero a la vista.",
+    "level": 3
+  },
+  {
+    "id": "d102",
+    "a": "Luna de miel en Carlos Paz, en este mismo hotel.",
+    "b": "Luna de miel en un all inclusive del Caribe, pero con tus suegros.",
+    "level": 1
+  },
+  {
+    "id": "d103",
+    "a": "Festejar todos los aniversarios con tus suegros.",
+    "b": "Festejar todos los aniversarios con esta junta.",
+    "level": 1
+  },
+  {
+    "id": "d104",
+    "a": "Bailar el vals con tu suegro, lento y mirándolo a los ojos, una canción entera.",
+    "b": "Que tu suegro te dé un consejo sexual en el brindis, delante de todos.",
+    "level": 3
+  },
+  {
+    "id": "d105",
+    "a": "Que tu primer hijo salga igualito a tu suegro.",
+    "b": "Que salga igualito al más feo de esta junta.",
+    "level": 2
+  },
+  {
+    "id": "d106",
+    "a": "Despertarte mañana con un tatuaje que no te acordás de haberte hecho.",
+    "b": "Despertarte con un mensaje mandado a tu suegra que no te acordás de haber mandado.",
+    "level": 2
+  },
+  {
+    "id": "d107",
+    "a": "Vivir 5 años en un monoambiente pegado a la casa de tus suegros.",
+    "b": "Vivir 5 años en una casa enorme con el más desordenado de esta junta.",
+    "level": 1
+  },
+  {
+    "id": "d108",
+    "a": "Que tus amigos te bailen una coreografía en tanga en el casamiento.",
+    "b": "Bailársela vos a {novia}, solo, delante de todos los invitados.",
+    "level": 3
+  },
+  {
+    "id": "d109",
+    "a": "Que tu suegro se ponga en pedo en la fiesta y cuente cómo conoció a tu suegra, con detalles.",
+    "b": "Que se ponga en pedo tu viejo y cuente cómo te encargaron a vos.",
+    "level": 3
+  },
+  {
+    "id": "d110",
+    "a": "Que esta despedida salga en La Voz del Interior.",
+    "b": "Que llegue completa al grupo de las amigas de {novia}.",
+    "level": 2
+  },
+  {
+    "id": "d111",
+    "a": "Tener que decirle “papá” a tu suegro para siempre.",
+    "b": "Que tu suegro te diga “nene” para siempre, delante de todos.",
+    "level": 1
+  },
+  {
+    "id": "d112",
+    "a": "Que todos los regalos de casamiento sean licuadoras.",
+    "b": "Que te regalen plata, pero la ponga tu suegro y te pida rendición de cuentas.",
+    "level": 1
+  },
+  {
+    "id": "d113",
+    "a": "Que en cada asado familiar te hagan contar cómo conociste a {novia}, versión completa.",
+    "b": "Que lo cuente siempre tu suegro, con su versión.",
+    "level": 1
+  },
+  {
+    "id": "d114",
+    "a": "Que la familia de {novia} se sume a esta despedida desde ahora mismo.",
+    "b": "Repetir esta despedida entera la noche antes del casamiento.",
+    "level": 2
+  },
+  {
+    "id": "d115",
+    "a": "Pasar toda la fiesta del casamiento sentado en la mesa de los nenes.",
+    "b": "Pasarla en la mesa de las tías que preguntan cuándo viene el nieto.",
+    "level": 1
   }
 ]
