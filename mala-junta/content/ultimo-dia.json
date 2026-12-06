@@ -116,13 +116,6 @@
       "level": 1
     },
     {
-      "id": "q011",
-      "chapter": "inicio",
-      "text": "¿Qué fue lo primero que les contó a sus amigos sobre {novia}?",
-      "type": "text",
-      "level": 1
-    },
-    {
       "id": "q012",
       "chapter": "citas",
       "text": "¿Dónde tuvieron su primera cita?",
@@ -134,18 +127,6 @@
       "chapter": "citas",
       "text": "¿Qué hicieron en esa primera cita?",
       "type": "text",
-      "level": 1
-    },
-    {
-      "id": "q014",
-      "chapter": "citas",
-      "text": "¿Quién pagó la primera cita?",
-      "type": "choice",
-      "options": [
-        "{novio}",
-        "{novia}",
-        "Mitad y mitad"
-      ],
       "level": 1
     },
     {
@@ -236,19 +217,6 @@
       "level": 1
     },
     {
-      "id": "q026",
-      "chapter": "noviazgo",
-      "text": "¿Quién dijo «te amo» primero?",
-      "type": "choice",
-      "options": [
-        "{novio}",
-        "{novia}",
-        "Los dos a la vez",
-        "Nadie se acuerda"
-      ],
-      "level": 1
-    },
-    {
       "id": "q027",
       "chapter": "noviazgo",
       "text": "¿Cuándo se dio cuenta de que estaba enamorado?",
@@ -263,23 +231,9 @@
       "level": 1
     },
     {
-      "id": "q029",
-      "chapter": "noviazgo",
-      "text": "¿Cuál fue el primer apodo que le puso?",
-      "type": "text",
-      "level": 1
-    },
-    {
       "id": "q030",
       "chapter": "noviazgo",
       "text": "¿Qué canción asocia {novio} con {novia}?",
-      "type": "text",
-      "level": 1
-    },
-    {
-      "id": "q031",
-      "chapter": "noviazgo",
-      "text": "¿Cuándo subieron la primera foto juntos a redes?",
       "type": "text",
       "level": 1
     },
